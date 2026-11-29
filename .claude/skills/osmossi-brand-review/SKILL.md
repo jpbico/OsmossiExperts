@@ -9,6 +9,9 @@ Owner agent: `content-studio`. Runs on every draft; nothing reaches Andrea witho
 
 ## Checklist
 **Visual**
+- [ ] Every product, box and logo on every page is a real supplied asset (compare each image's
+      `mediaId` with the assets you imported; open every page's thumbnail). Any AI-redrawn product,
+      invented packaging or fake logo text → FIX, rebuild from a template
 - [ ] Logo exactly as supplied: not recolored, stretched, cropped or redrawn; enough contrast
 - [ ] Colors from the brand kit only (main: Beige Sand `#D6C2A1`, Green `#3E5139`)
 - [ ] Fonts: Playfair Display (headlines), Lora (body) only

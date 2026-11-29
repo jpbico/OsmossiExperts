@@ -13,8 +13,8 @@ Owner agent: `content-studio`.
 
 ## Steps
 1. Do **not** use Canva `create-video`: it generates AI footage, not an edit of our clips.
-   Build a 9:16 storyboard design with `create-design` (format "Instagram Story", brand kit
-   `kAHOo0oQgAk`), one page per scene, from real product photos imported from Shopify's CDN.
+   Build the 9:16 storyboard by filling the Reel storyboard brand template with `autofill-design`
+   (never `create-design`, which can redraw products), using real photos imported into Canva.
 2. **Plan the timeline** before building: a table of time, clip, on-screen text, and note.
    - 0–2 s: hook (detail close-up, motion, reveal, or on-screen question).
    - Product showcase: cut every 1–3 s. Artisan or process story: slower, lingering shots.

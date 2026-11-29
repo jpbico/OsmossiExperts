@@ -9,3 +9,5 @@
 - Drafts are filed by brand of the hero product: Productos Pagina Web › Opalo|Pausayu › Borradores › YYYY › MM Mes.
 - Black Days slide and Shopify collection image say "One of a kind" (banned) — flagged to partners 2026-11-25.
 - Images uploaded through create-upload-url can't be moved into folders (Canva: 'Not allowed to access this folder'); they stay in Uploads. Designs can be moved.
+- 2026-11-29: Canva create-design deformed the Ravello, invented a non-Osmossi gift box and a fake 'smossi' logo in the Story/Reel drafts. Never use it for product images. Signature box photo = asset MAHb_Cr4C68 cropped to its right half (imageBox top -35.6, left -364.5, 960x960 in a 560x889 frame) — it's the Black Days ad, so crop out the text. Ask partners for a clean JPG of the box.
+- Publishing a design as a brand template consumes the design ID; use create-design-from-brand-template (page_numbers) to get a copy.

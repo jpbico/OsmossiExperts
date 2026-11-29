@@ -52,6 +52,13 @@ If the month folder is missing, create it under the year folder with `create-fol
 - `pinterest-pin-builder`: 2–3 Pins per product, boards, SEO copy.
 - `osmossi-brand-review`: the check every draft passes before Andrea sees it.
 
+## Hard rule: no AI-generated product imagery
+**Never use Canva `create-design` (or `generate-design`) for anything that shows a product.**
+On 2026-11-29 it altered real photos: it deformed the Ravello bum bag, invented a cardboard gift
+box that is not Osmossi's signature box, and set a fake "smossi" text in place of the logo. Build
+product posts only with `autofill-design` on the published brand templates, `resize-design` of an
+approved design, or `edit-design` placing real assets (`insert_fill` / `update_fill`).
+
 ## Brand templates (fill these first)
 Use `autofill-design` with these published templates instead of generating a layout. Photos are
 Canva asset IDs (import first); keep text short enough for the box.
@@ -61,7 +68,8 @@ Canva asset IDs (import first); keep text short enough for the box.
 | Feed post 4:5 | `EAHcVbd18nY` | `photo`, `headline`, `subline` |
 | Carousel 4:5 (5 pages) | `EAHcVc1IJsY` | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `worn_photo`, `worn_caption`, `origin_photo`, `origin_title`, `origin_lines` |
 | Pinterest Pin 2:3 | `EAHcVbp3niQ` | `photo`, `overlay`, `subline` |
-| Story, Reel | not yet | build with `create-design` until their templates are approved |
+| Story 9:16 (3 frames) | draft v2 `DAHcVfyVojA`, awaiting approval | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `moment_photo` |
+| Reel storyboard 9:16 (4 frames) | draft v2 `DAHcVceNVd4`, awaiting approval | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `worn_photo`, `worn_caption`, `end_photo` |
 
 After autofill: move the new design to the brand's draft month folder and run `osmossi-brand-review`.
 

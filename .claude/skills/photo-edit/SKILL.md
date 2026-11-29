@@ -19,7 +19,8 @@ Owner agent: `content-studio`.
 2. **Bring them into Canva**: product photos from Shopify's public CDN with
    `upload-asset-from-url`. SharePoint files cannot be sent to Canva from here: name them in the
    draft for Andrea to add. (HEIC files may need a JPG export.)
-3. **Build the design from the brand kit**: Beige Sand and Green as main colors; Playfair Display
+3. **Build the design from a brand template** (`autofill-design`), never with `create-design`, which
+   can redraw products. Then check the brand-kit rules: Beige Sand and Green as main colors; Playfair Display
    for headlines, Lora for body; logo exactly as supplied, small, with enough contrast.
 4. **Grade** (in Canva's photo adjustments): slightly warm white balance, gentle contrast, lifted
    shadows, controlled highlights, moderate saturation. The product color must match the real
