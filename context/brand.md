@@ -25,7 +25,8 @@ Exclusive · Unique · Original designs · Premium quality · Curated · Selecti
 - Osmossi curates; never "we make" or "our workshop".
 - No blanket (store-wide) discounts. A targeted discount Juan Pablo approved is fine; say it
   exactly as set up in Shopify (amount, products, dates). Current: Black Days, 15% off Opalo
-  bum bags, Nov 26–30, 2026.
+  bum bags, Nov 26–30, 2026. Standing: 10% off the first order for new email subscribers
+  (welcome code, shown only on the sign-up form and welcome emails, never as a sale).
 - Every product post links to its product page (not the homepage), with UTM tags.
 
 ## Brand assets

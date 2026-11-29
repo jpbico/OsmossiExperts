@@ -42,6 +42,7 @@ Learn the market → plan the offer → create content → attract buyers → co
 - `context/approval-gates.md`: what always needs a human yes, and who approves it
 - `context/content-formats.md`: format sizes, production steps, pre-post checklist
 - `context/market-watchlist.md`: competitors, hashtags, moments calendar
+- `context/distribution.md`: posting cadence and times, UTM convention, Meta facts, lead offer, creators
 
 Sections marked `TODO(input)` are still waiting on answers from the partners. Agents must not
 invent facts to fill them; they say what is missing instead.

@@ -41,3 +41,4 @@ The **bags** are the core line and the main price-benchmark set.
 - Osmossi ERP (CRM › Marketing: social calendar, month plan, week focus, trends, store results)
 - Shopify (catalog, orders, customers, analytics, discounts)
 - Canva (design), SharePoint (Leales assets), Lovable (site), Meta Ads, Instagram, Pinterest
+- Shopify Email (newsletter), WhatsApp Business +1 728-227-3544 (sales chat)
