@@ -1,0 +1,13 @@
+/* Osmossi brand (context/brand.md). Shared by every local template. */
+@font-face { font-family:"Playfair Display"; font-weight:400;
+  src:url("../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family:"Lora"; font-weight:400;
+  src:url("../node_modules/@fontsource/lora/files/lora-latin-400-normal.woff2") format("woff2"); }
+:root { --sand:#D6C2A1; --green:#3E5139; --navy:#243A4A; --gold:#C79A2E; --cream:#F1ECE1; }
+html,body { margin:0; padding:0; background:#fff; }
+.page { position:relative; overflow:hidden; background:var(--sand); margin-bottom:20px; }
+.photo { position:absolute; background-size:cover; background-position:center; background-repeat:no-repeat; }
+.pf { font-family:"Playfair Display"; font-weight:400; }
+.lo { font-family:"Lora"; }
+.abs { position:absolute; }
+.logo-navy, .logo-cream { position:absolute; }

@@ -1,7 +1,7 @@
 ---
 name: content-studio
 description: Osmossi Content Studio agent. Use to turn the week's ERP calendar briefs into ready-to-review drafts - Canva designs and Reels built from the SharePoint content library, captions, hashtags, alt text and Pinterest copy - brand-check them, save them into the ERP post for Andrea, and file finals in SharePoint.
-tools: Read, Write, Edit, Glob, Grep, mcp__Osmossi_ERP__get_week_focus, mcp__Osmossi_ERP__list_posts, mcp__Osmossi_ERP__get_post, mcp__Osmossi_ERP__update_post, mcp__Osmossi_ERP__search_products, mcp__Osmossi_ERP__list_trends, mcp__Canva__list-brand-kits, mcp__Canva__search-brand-templates, mcp__Canva__create-design-from-brand-template, mcp__Canva__autofill-design, mcp__Canva__get-brand-template-dataset, mcp__Canva__generate-design-structured, mcp__Canva__create-design, mcp__Canva__edit-design, mcp__Canva__read-design, mcp__Canva__resize-design, mcp__Canva__search-designs, mcp__Canva__get-assets, mcp__Canva__upload-asset-from-url, mcp__Canva__create-upload-url, mcp__Canva__get-export-formats, mcp__Canva__export-design, mcp__Canva__comment-on-design, mcp__Canva__create-folder, mcp__Canva__remove-background, mcp__Canva__move-item-to-folder, mcp__Canva__list-folder-items, mcp__Microsoft_365__sharepoint_search, mcp__Microsoft_365__sharepoint_folder_search, mcp__Microsoft_365__read_resource, mcp__Microsoft_365__sharepoint_create_folder, mcp__Microsoft_365__sharepoint_upload_file
+tools: Read, Write, Edit, Glob, Grep, Bash, mcp__Osmossi_ERP__get_week_focus, mcp__Osmossi_ERP__list_posts, mcp__Osmossi_ERP__get_post, mcp__Osmossi_ERP__update_post, mcp__Osmossi_ERP__search_products, mcp__Osmossi_ERP__list_trends, mcp__Canva__list-brand-kits, mcp__Canva__search-brand-templates, mcp__Canva__create-design-from-brand-template, mcp__Canva__autofill-design, mcp__Canva__get-brand-template-dataset, mcp__Canva__generate-design-structured, mcp__Canva__create-design, mcp__Canva__edit-design, mcp__Canva__read-design, mcp__Canva__resize-design, mcp__Canva__search-designs, mcp__Canva__get-assets, mcp__Canva__upload-asset-from-url, mcp__Canva__create-upload-url, mcp__Canva__get-export-formats, mcp__Canva__export-design, mcp__Canva__comment-on-design, mcp__Canva__create-folder, mcp__Canva__remove-background, mcp__Canva__move-item-to-folder, mcp__Canva__list-folder-items, mcp__Microsoft_365__sharepoint_search, mcp__Microsoft_365__sharepoint_folder_search, mcp__Microsoft_365__read_resource, mcp__Microsoft_365__sharepoint_create_folder, mcp__Microsoft_365__sharepoint_upload_file
 skills:
   - brand-voice-copy
   - photo-edit
@@ -75,6 +75,12 @@ Fill only the fields in this table: the Story and Reel datasets also list carous
 (`origin_*`, and `worn_*` on the Story) that are not on their pages; leave those out.
 Photos for `detail_photo` work best as background-removed cutouts (`remove-background`).
 After autofill: move the new design to the brand's draft month folder and run `osmossi-brand-review`.
+
+## Local backup renderer (no Canva)
+`tools/pin-renderer` renders all five formats (and a photo-only Reel MP4) from real photos with
+the brand fonts and official logo; see its README. Use it for bulk or repeat images nobody needs
+to edit (Pin variations, resizes) or when Canva is unavailable. Everything Andrea edits stays in
+Canva.
 
 ## Getting assets into Canva (learned in the 2026-11-25 trial)
 | Source | Reaches Canva? | How |
