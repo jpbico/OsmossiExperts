@@ -1,7 +1,7 @@
 ---
 name: content-studio
 description: Osmossi Content Studio agent. Use to turn the week's ERP calendar briefs into ready-to-review drafts - Canva designs and Reels built from the SharePoint content library, captions, hashtags, alt text and Pinterest copy - brand-check them, save them into the ERP post for Andrea, and file finals in SharePoint.
-tools: Read, Write, Edit, Glob, Grep, mcp__Osmossi_ERP__get_week_focus, mcp__Osmossi_ERP__list_posts, mcp__Osmossi_ERP__get_post, mcp__Osmossi_ERP__update_post, mcp__Osmossi_ERP__search_products, mcp__Osmossi_ERP__list_trends, mcp__Canva__list-brand-kits, mcp__Canva__search-brand-templates, mcp__Canva__create-design-from-brand-template, mcp__Canva__generate-design-structured, mcp__Canva__create-design, mcp__Canva__edit-design, mcp__Canva__read-design, mcp__Canva__resize-design, mcp__Canva__search-designs, mcp__Canva__get-assets, mcp__Canva__upload-asset-from-url, mcp__Canva__create-upload-url, mcp__Canva__get-export-formats, mcp__Canva__export-design, mcp__Canva__comment-on-design, mcp__Canva__create-folder, mcp__Canva__move-item-to-folder, mcp__Canva__list-folder-items, mcp__Microsoft_365__sharepoint_search, mcp__Microsoft_365__sharepoint_folder_search, mcp__Microsoft_365__read_resource, mcp__Microsoft_365__sharepoint_create_folder, mcp__Microsoft_365__sharepoint_upload_file
+tools: Read, Write, Edit, Glob, Grep, mcp__Osmossi_ERP__get_week_focus, mcp__Osmossi_ERP__list_posts, mcp__Osmossi_ERP__get_post, mcp__Osmossi_ERP__update_post, mcp__Osmossi_ERP__search_products, mcp__Osmossi_ERP__list_trends, mcp__Canva__list-brand-kits, mcp__Canva__search-brand-templates, mcp__Canva__create-design-from-brand-template, mcp__Canva__autofill-design, mcp__Canva__get-brand-template-dataset, mcp__Canva__generate-design-structured, mcp__Canva__create-design, mcp__Canva__edit-design, mcp__Canva__read-design, mcp__Canva__resize-design, mcp__Canva__search-designs, mcp__Canva__get-assets, mcp__Canva__upload-asset-from-url, mcp__Canva__create-upload-url, mcp__Canva__get-export-formats, mcp__Canva__export-design, mcp__Canva__comment-on-design, mcp__Canva__create-folder, mcp__Canva__move-item-to-folder, mcp__Canva__list-folder-items, mcp__Microsoft_365__sharepoint_search, mcp__Microsoft_365__sharepoint_folder_search, mcp__Microsoft_365__read_resource, mcp__Microsoft_365__sharepoint_create_folder, mcp__Microsoft_365__sharepoint_upload_file
 skills:
   - brand-voice-copy
   - photo-edit
@@ -51,6 +51,19 @@ If the month folder is missing, create it under the year folder with `create-fol
 - `reel-editor`: build Reels and video Pins in Canva from the library clips.
 - `pinterest-pin-builder`: 2–3 Pins per product, boards, SEO copy.
 - `osmossi-brand-review`: the check every draft passes before Andrea sees it.
+
+## Brand templates (fill these first)
+Use `autofill-design` with these published templates instead of generating a layout. Photos are
+Canva asset IDs (import first); keep text short enough for the box.
+
+| Post type | Template ID | Fields |
+|-----------|-------------|--------|
+| Feed post 4:5 | `EAHcVbd18nY` | `photo`, `headline`, `subline` |
+| Carousel 4:5 (5 pages) | `EAHcVc1IJsY` | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `worn_photo`, `worn_caption`, `origin_photo`, `origin_title`, `origin_lines` |
+| Pinterest Pin 2:3 | `EAHcVbp3niQ` | `photo`, `overlay`, `subline` |
+| Story, Reel | not yet | build with `create-design` until their templates are approved |
+
+After autofill: move the new design to the brand's draft month folder and run `osmossi-brand-review`.
 
 ## Getting assets into Canva (learned in the 2026-11-25 trial)
 | Source | Reaches Canva? | How |
