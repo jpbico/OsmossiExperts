@@ -18,8 +18,12 @@ Drafts built 2026-11-26 from brand kit "Osmossi" (`kAHOo0oQgAk`), filed in Canva
 | Story v2 | [DAHcVfyVojA](https://www.canva.com/d/kWJihzb6B4wz7PQ) | hook · beadwork detail · signature box + Shop CTA | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `moment_photo` |
 | Reel storyboard v2 | [DAHcVceNVd4](https://www.canva.com/d/L6XQ8A6bvmu9t-1) | cover/hook · detail · worn · signature box end card | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `worn_photo`, `worn_caption`, `end_photo` |
 
-Known, not fixed: the navy logo is low-contrast on Green (same as the approved carousel); the
-detail frame shows the photo's beige fringe-shadow background below the bag.
+2026-11-29 cleanup: every photo in all five templates swapped for the original Shopify photo
+(Canva's generator had re-rendered them, leaving ghost shapes such as the fringe shadow). The
+detail frame is now the real Ravello cut out with `remove-background` (asset `MAHcVru7-6U`) on
+Beige Sand. Feed, Carousel and Pin republished. v1 Story/Reel drafts and two working copies
+moved to Canva folder "Para eliminar" (the connector has no delete tool).
+Known, not fixed: the navy logo is low-contrast on Green.
 
 ## Steps to go live
 1. Review each draft in Canva (layout, logo, fonts, colors); edit by hand if needed.
