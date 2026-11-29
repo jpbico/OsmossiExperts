@@ -1,7 +1,7 @@
 # Osmossi Canva brand templates
 
 Drafts built 2026-11-26 from brand kit "Osmossi" (`kAHOo0oQgAk`), filed in Canva
-`Productos Pagina Web › Templates`. Status (2026-11-29): Feed, Carousel and Pin **published and tagged**. Story and Reel v1 rejected (AI-altered product and box); **v2 rebuilt from the approved carousel with real photos only, awaiting approval**.
+`Productos Pagina Web › Templates`. Status (2026-11-29): **all five approved by Juan Pablo and published**: Feed `EAHcVbd18nY`, Carousel `EAHcVc1IJsY`, Pin `EAHcVbp3niQ`, Story `EAHcVtXiU98`, Reel storyboard `EAHcVqEMPjg`.
 
 ## Drafts
 | Template | Canva design | Review notes (brand check) |

@@ -68,9 +68,12 @@ Canva asset IDs (import first); keep text short enough for the box.
 | Feed post 4:5 | `EAHcVbd18nY` | `photo`, `headline`, `subline` |
 | Carousel 4:5 (5 pages) | `EAHcVc1IJsY` | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `worn_photo`, `worn_caption`, `origin_photo`, `origin_title`, `origin_lines` |
 | Pinterest Pin 2:3 | `EAHcVbp3niQ` | `photo`, `overlay`, `subline` |
-| Story 9:16 (3 frames) | draft v2 `DAHcVfyVojA`, awaiting approval | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `moment_photo` |
-| Reel storyboard 9:16 (4 frames) | draft v2 `DAHcVceNVd4`, awaiting approval | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `worn_photo`, `worn_caption`, `end_photo` |
+| Story 9:16 (3 frames) | `EAHcVtXiU98` | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `moment_photo` |
+| Reel storyboard 9:16 (4 frames) | `EAHcVqEMPjg` | `hook_photo`, `hook`, `detail_photo`, `detail_caption`, `worn_photo`, `worn_caption`, `end_photo` |
 
+Fill only the fields in this table: the Story and Reel datasets also list carousel fields
+(`origin_*`, and `worn_*` on the Story) that are not on their pages; leave those out.
+Photos for `detail_photo` work best as background-removed cutouts (`remove-background`).
 After autofill: move the new design to the brand's draft month folder and run `osmossi-brand-review`.
 
 ## Getting assets into Canva (learned in the 2026-11-25 trial)
