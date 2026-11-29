@@ -26,7 +26,7 @@ Owner agent: `distribution-ads`. Reference: `context/distribution.md` (Creators)
 3. **Offer mix.** These are proposals; Juan Pablo approves each deal.
    - **Gifted:** one in-stock piece (Opalo bum bag first), sent in the signature gift box. The creator agrees to 1 Reel + 2 Stories with a link.
    - **Fee:** for creators with strong engagement. A starting range to propose is $50–$150 per Reel + Stories. TODO(input): fee cap.
-   - **Affiliate code:** for example `<NAME>10`, 10% off for their followers, plus a commission on sales. TODO(input): commission rate (proposal 10–15%). Track it with the code, and UTM `utm_source=<handle>&utm_medium=creator`. Consider the free Shopify Collabs app to manage codes and payouts.
+   - **Affiliate code:** for example `<NAME>10`, 10% off for their followers, plus a **10% commission** on sales made with the code (agreed by Juan Pablo, 2026-11-29). Track it with the code, and UTM `utm_source=<handle>&utm_medium=creator`. Consider the free Shopify Collabs app to manage codes and payouts.
    - **Usage rights:** ask permission to reshare and to run their Reel as a partnership ad for 30 days. Always written; always Juan Pablo's yes on terms.
 4. **Draft the outreach.** Write a first DM (short and warm; English with a Spanish touch if it suits them; why them, what Osmossi is, the offer, no pressure), one follow-up 5–7 days later, and a one-page brief:
    - the product and its story

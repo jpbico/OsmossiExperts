@@ -36,30 +36,34 @@ Two ways:
 
 ## 3. 10% welcome offer (approved 2026-11-29)
 
-### 3a. Shopify segment + discount (Juan Pablo; the agent can create the discount once you confirm)
-1. Shopify admin › **Customers** › **Segments** › **Create segment**. Use this query:
-   `email_subscription_status = 'SUBSCRIBED' AND number_of_orders = 0`
-   Name it **"Subscribers, no orders"**.
-2. **Discounts** › **Create discount** › Amount off products (or Amount off order) › code **WELCOME10**:
-   - Value: 10%
-   - Applies to: all products
-   - Eligibility: **Specific customer segments** › "Subscribers, no orders"
-   - Maximum uses: **Limit to one use per customer**
-   - Combinations: leave off, so it doesn't stack with Black Days or other sales
-   - Start: the day the form goes live. No end date.
+### 3a. Sign-up form: built, waiting for your merge + Publish
+- Repo `jpbico/osmossi-storefront`, branch **`claude/newsletter-signup`** (not merged).
+- What it adds:
+  - A footer form ("Join the Osmossi list").
+  - A gentle pop-up: after 20 s or half a page of scrolling, only after the cookie banner is answered, never on account, sign-in or policy pages, and hidden 14 days after closing.
+  - English and Spanish text.
+  - A Meta `Lead` / GA4 `generate_lead` event on sign-up.
+- The new backend function `newsletter-signup` saves the email in Shopify as a customer with email marketing consent, tagged `newsletter-welcome`.
+- Tests, type-check and production build pass.
 
-### 3b. Sign-up form on osmossi.com (Lovable store)
-The store has no sign-up form yet. It needs one built in Lovable: a footer form plus a gentle
-pop-up. It saves the email to Shopify as a customer with email marketing consent, through a
-small backend function using the Shopify Admin API. The full spec is in the `lead-capture`
-skill. When you say go, the agent can send this to the Osmossi Lovable project (it uses
-Lovable credits).
+**To go live:**
+1. **Shopify app scopes.** The function reuses the existing `SHOPIFY_ADMIN_CLIENT_ID` / `SHOPIFY_ADMIN_CLIENT_SECRET` app (the one the build uses for discounts). In the Shopify Dev Dashboard, that app needs the scopes **`read_customers`** and **`write_customers`**. Add them if missing, and release a new version.
+2. **Secrets.** In Lovable › Cloud › Secrets, check that `SHOPIFY_ADMIN_CLIENT_ID` and `SHOPIFY_ADMIN_CLIENT_SECRET` exist for edge functions too (same values).
+3. **Merge.** Merge `claude/newsletter-signup` into `main` on GitHub. Lovable syncs `main`, which costs no credits.
+4. **Test and publish.** Test in the Lovable preview with your own email: the customer should show in Shopify as "Subscribed" with tag `newsletter-welcome`. Then click **Publish**.
+5. **Tell the agent the form is live.** It then creates WELCOME10 (3b) starting that day.
+
+### 3b. Discount WELCOME10 (agent creates it on go-live day)
+- Code `WELCOME10`, 10% off all products.
+- Customer segment **"Customers who haven't purchased"** (already exists in Shopify).
+- One use per customer; doesn't combine with other discounts; no end date.
+- Start: the day the form is published, as you decided. It isn't created yet, because the start date has to be the real go-live date.
 
 ### 3c. Shopify Email welcome flow (Andrea)
 1. Install **Shopify Email** if needed (free up to 10,000 emails a month).
 2. **Marketing** › **Automations** › **Create automation** › template **"Welcome new subscribers with a discount"**.
-3. Set the discount to **WELCOME10**, paste the 3 emails from `docs/lead-capture/welcome-emails.md` (the agent drafts them), and turn it on.
-4. Add the business mailing address in **Settings** › **Store details**. It appears in every email footer (required by law).
+3. Set the discount to **WELCOME10** and paste the 3 emails from `docs/lead-capture/welcome-emails.md`. Add the footer from `docs/lead-capture/email-footer.md` (store address + disclaimers) to each one, then turn it on.
+4. The store address in Shopify (Settings › Store details) is 5521 N Military Trl, AP1108, Boca Raton, FL 33496. Shopify Email shows it in every footer.
 
 ## 4. WhatsApp Business (+1 728-227-3544)
 1. WhatsApp Business app › **Business tools**:
@@ -69,16 +73,15 @@ Lovable credits).
    - **Labels**
 2. The agent drafts the texts in `docs/lead-capture/whatsapp.md`.
 
-## 5. Automatic publishing (Instagram + Pinterest)
+## 5. Automatic publishing: option C, the ERP publisher (decided 2026-11-29)
 
-Today Andrea posts by hand. Pinterest is active but nothing has been posted yet. Options:
+Instagram and Pinterest posts will publish from the ERP through the official APIs, only after
+Andrea approves. Full design, limits and rollout: `docs/erp-publisher-design.md`.
 
-| Option | Instagram | Pinterest | Cost | Who sets it up | Notes |
-|--------|-----------|-----------|------|----------------|-------|
-| **A. Native schedulers** | Meta Business Suite › Planner (feed, Reels, Stories) | Pinterest › Create Pin › "Publish at a later date" (up to 30 days ahead) | Free | Andrea, each week | Fastest start. The agent prepares the week's pack (file, title, description, board, link) and Andrea schedules it once a week |
-| **B. One scheduler for both** | Buffer, Later or Planoly | same tool | Free tier or about $6–25 a month | Andrea | One calendar for both. Its calendar doesn't sync with the ERP, so posts are entered twice |
-| **C. ERP publisher (full automation)** | Instagram Graph API content publishing | Pinterest API v5 | Free APIs; Lovable credits to build | Juan Pablo creates the Meta and Pinterest developer apps; the agent briefs Lovable | Posts publish from the ERP at their time, **only when Andrea set them to `ready`**. Needs Instagram as a Business account linked to a Facebook Page, and Pinterest Business plus API "Standard access" (Pinterest reviews the app; trial access can't publish publicly) |
+**Start now (Juan Pablo):**
+1. Request **Pinterest Standard API access**. Pinterest reviews it, so it takes the longest.
+2. Create the **Meta Business app** and the **system user** token.
 
-**Recommendation:** start with **A** this week, so Pinterest starts getting posts now. Build **C** in
-December, when there's time for the Pinterest app review. Pick one and the agent will brief the
-next step.
+Steps for both are in the design doc.
+Until it's live, Andrea keeps posting by hand. Pins can go out through Pinterest's built-in
+scheduler in the meantime.

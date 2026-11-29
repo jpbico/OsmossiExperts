@@ -41,5 +41,5 @@ Owner agent: `distribution-ads`. Reference: `context/distribution.md` (Owned aud
 
 ## Rules
 - Creating or changing the discount is Juan Pablo's call. Sending emails or broadcasts is Andrea's. Changing the website is a partner's call (Lovable).
-- Email needs clear opt-in. Every email has unsubscribe and the business address (CAN-SPAM). TODO(input): business mailing address for the email footer.
+- Email needs clear opt-in. Every email has unsubscribe and the footer in `docs/lead-capture/email-footer.md` (business address + disclaimers).
 - WhatsApp: message only people who wrote first or ticked the WhatsApp box.

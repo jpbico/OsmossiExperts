@@ -15,9 +15,11 @@ Change these times only from what the `insights` agent reports (reach and clicks
 
 ## Who publishes
 - **Today:** Andrea publishes by hand in the Instagram app, then marks the ERP post `posted`.
-- **Next:** automate publishing (Meta Business Suite scheduler or another tool, and Pinterest).
-  Options and status: `docs/distribution-setup.md`. Whatever the tool, it may only publish
-  posts Andrea has set to `ready`.
+- **Next (decided 2026-11-29):** option C, an ERP publisher that posts to Instagram and
+  Pinterest through their official APIs, from December 2026. It only publishes posts Andrea
+  approved (`ready` + Approve & schedule). Design and partner prerequisites:
+  `docs/erp-publisher-design.md`. Stories with stickers and Reels with Instagram-library music
+  stay manual.
 
 ## ERP post status flow
 `idea` (planned) → Content Studio draft in the notes → Andrea approves → `ready` → published → `posted`.
@@ -68,13 +70,16 @@ The same name is used for organic posts and the Meta campaign, so both roll up t
 - **Email:** Shopify Email (free up to 10,000 emails a month).
 - **WhatsApp Business:** +1 728-227-3544 (the store's WhatsApp button already uses it).
 - **Sign-up offer:** 10% off the first order (approved by Juan Pablo on 2026-11-29). It is a
-  welcome code for new subscribers, not a store-wide sale. Setup steps:
-  `docs/distribution-setup.md`. TODO(input): code name and start date confirmed; sign-up form
-  live on osmossi.com.
+  welcome code for new subscribers, not a store-wide sale. Code **WELCOME10**: segment
+  "Customers who haven't purchased", one use per customer, starts the day the sign-up form
+  goes live. The form is built (storefront branch `claude/newsletter-signup`). Setup steps:
+  `docs/distribution-setup.md`.
+- **Email footer:** store address + legal disclaimer, `docs/lead-capture/email-footer.md`.
 
 ## Creators
 - Micro creators (5K–50K followers) who can promote handcrafted Latin American luxury goods:
   Latina, fashion, lifestyle, motherhood and home creators, ideally in Miami, Fort Lauderdale,
   Boca or Los Angeles.
-- Offer: a mix of a gifted piece, a fee and an affiliate code. Terms: see the
-  `creator-outreach` skill. Every fee, gift and agreement needs Juan Pablo's yes.
+- Offer: a mix of a gifted piece, a fee and an affiliate code. Affiliate commission: **10%**
+  of sales made with the creator's code (2026-11-29). TODO(input): fee cap per creator.
+  Terms: see the `creator-outreach` skill. Every fee, gift and agreement needs Juan Pablo's yes.

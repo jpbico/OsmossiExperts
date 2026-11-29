@@ -16,8 +16,16 @@
 - Meta Ads Manager isn't reachable from a cloud session (no Claude in Chrome); it needs a partner's computer.
 - The December 2026 month plan was empty on 2026-11-29. `growth-planner` must fill it before scheduling December.
 
+## Decisions (Juan Pablo, 2026-11-29, round 2)
+- WELCOME10 starts the day the sign-up form goes live. Segment "Customers who haven't purchased" (gid://shopify/Segment/655943991594), one use per customer. Not created yet; create it on go-live day.
+- Sign-up form built in code (storefront repo, branch claude/newsletter-signup), with no Lovable credits. Rule: build in code and push to GitHub, don't spend Lovable credits.
+- Publishing automation: option C (ERP publisher), start in December. Design in docs/erp-publisher-design.md.
+- Creator affiliate commission: 10%.
+- Email footer: store address + Osmossi disclaimers (docs/lead-capture/email-footer.md).
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
-- WELCOME10 creation (start date), sign-up form build, Shopify Email flow, business address for the footer.
-- Creator fee cap and commission rate.
-- Publishing automation option A/B/C.
+- Form go-live: Shopify app scopes read/write_customers, merge, publish. Then create WELCOME10.
+- Shopify Email welcome flow (Andrea).
+- Creator fee cap.
+- ERP publisher: Pinterest Standard access, Meta system user, access to the ERP repo.
