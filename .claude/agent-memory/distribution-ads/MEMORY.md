@@ -34,9 +34,11 @@
 
 - 2026-11-30: the sign-up function tags returning buyers `newsletter-returning` (no WELCOME10). Customers get the same "Gracias" either way, so the form can't reveal who has ordered. Welcome automation: condition on orders = 0 → WELCOME10 series, else the "Welcome back" email. The bag note says WELCOME10 is first-order only.
 
+- 2026-11-30: storefront published (Lovable deployment d582cd7a, main cd845ef): sign-up form, discount links, Shopify-link redirects and bag sale/code totals are live. Test customer juanpabloamtest1@live.com deleted.
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
-- Form go-live: Andrea turns on the Shopify Email welcome automation, test once more, then Publish.
+- Andrea: turn on the welcome automation (condition orders = 0 → WELCOME10 series, else Welcome back). Sign-ups before that get no welcome email.
 - Shopify Email welcome flow (Andrea).
 - Creator fee cap.
 - ERP publisher: Pinterest Standard access, Meta system user, access to the ERP repo.
