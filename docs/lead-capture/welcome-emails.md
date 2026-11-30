@@ -6,7 +6,9 @@ subscribers `newsletter-welcome`.
 Discount: **WELCOME10**: 10% off, one use per customer, segment "Customers who haven't
 purchased", doesn't combine with other discounts.
 Footer: `docs/lead-capture/email-footer.md` on every email.
-Links: `https://www.osmossi.com/...?utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-N`
+Links: `https://www.osmossi.com/...?discount=WELCOME10&utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-N`.
+`discount=WELCOME10` makes the store apply the code at checkout automatically (kept 14 days in
+that browser). Customers can still type it at checkout if they come back on another device.
 
 Before turning it on, check that the 3 hero pieces are in stock and swap any that sold out.
 
@@ -27,7 +29,7 @@ To say gracias for joining us, here is **10% off your first order**:
 
 **WELCOME10**
 
-[Shop the collection →](https://www.osmossi.com/shop?utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-1)
+[Shop the collection →](https://www.osmossi.com/shop?discount=WELCOME10&utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-1)
 
 Three pieces our community loves (replace any that sold out):
 - **Bum Bag – Ravello**: hand-beaded, bead by bead.
@@ -53,7 +55,7 @@ weaving. A Bum Bag is beaded by hand, one bead at a time. No two come out exactl
 Our part is simple: find work like this, honor it and bring it to you, packed by our family
 in our signature hummingbird gift box, ready to open or ready to give.
 
-[Meet the pieces →](https://www.osmossi.com/shop?utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-2)
+[Meet the pieces →](https://www.osmossi.com/shop?discount=WELCOME10&utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-2)
 
 Your welcome code **WELCOME10** is still waiting for you. 🤍
 
@@ -76,4 +78,4 @@ When you're ready, **WELCOME10** gives you 10% off your first order.
 Questions about a piece, its size or the gift box? Write us on WhatsApp, we answer in English
 or Spanish: [Chat with us](https://wa.me/17282273544?text=Hola%20Osmossi)
 
-[Find your piece →](https://www.osmossi.com/shop?utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-3)
+[Find your piece →](https://www.osmossi.com/shop?discount=WELCOME10&utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-3)
