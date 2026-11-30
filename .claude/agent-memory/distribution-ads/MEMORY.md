@@ -28,6 +28,8 @@
 - Test sign-up OK: the customer was created SUBSCRIBED with tags newsletter-welcome, signup-footer, lang-en. Test customer: juanpabloamtest1@live.com (to delete once confirmed).
 - WELCOME10 created (DiscountCodeNode/1669740003626): 10%, all products, segment "Customers who haven't purchased", once per customer, combines with shipping only, starts 2026-11-30.
 
+- Storefront main 3f1b1d9 (2026-11-30): links with ?discount=CODE apply the code at Shopify checkout (kept 14 days); Shopify-style links (/products/x, /collections/y, /discount/CODE, /cart, /policies/...) redirect to our routes. Use /product/<handle> in our own links; Shopify's /products/ links also work now.
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Form go-live: Andrea turns on the Shopify Email welcome automation, test once more, then Publish.
