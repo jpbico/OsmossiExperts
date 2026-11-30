@@ -117,7 +117,7 @@ them, and our seasonal moments.
 
 [See what's new →](https://www.osmossi.com/shop?utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=welcome-back)
 
-Loving your piece? We'd love to see it. Tag us **@osmossi**, or reply to this email with a photo. 🤍
+Loving your piece? We'd love to see it. Tag us **@osmossi.purpose**, or reply to this email with a photo. 🤍
 
 Free U.S. shipping on orders from $70 · Free 15-day returns · Pay in 4 with Shop Pay
 
