@@ -17,7 +17,7 @@ Before turning it on, check that the 3 hero pieces are in stock and swap any tha
 ## Email 1: right away
 
 - **Subject:** Bienvenida to Osmossi 🤍 Here's your 10%
-- **Preview text:** Handmade by artisans in Colombia, chosen for you.
+- **Preview text:** Handmade by artisans in Latin-American, curated for you.
 - **Image:** Ravello worn (lifestyle), full width.
 
 Hola{{ customer.first_name | prepend: " " }},
