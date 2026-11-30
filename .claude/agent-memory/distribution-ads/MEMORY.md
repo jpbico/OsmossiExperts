@@ -30,6 +30,8 @@
 
 - Storefront main 3f1b1d9 (2026-11-30): links with ?discount=CODE apply the code at Shopify checkout (kept 14 days); Shopify-style links (/products/x, /collections/y, /discount/CODE, /cart, /policies/...) redirect to our routes. Use /product/<handle> in our own links; Shopify's /products/ links also work now.
 
+- 2026-11-30: WELCOME10 changed to combine with product discounts (Juan Pablo). Shopify applies one product discount per piece. A code can only sit next to a sale in the same order if BOTH are set to combine with product discounts, so set future sales that way. Customers are told: "WELCOME10 doesn't combine with other discounts on the same piece."
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Form go-live: Andrea turns on the Shopify Email welcome automation, test once more, then Publish.

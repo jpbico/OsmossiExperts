@@ -4,7 +4,8 @@ Status: draft · approved by Andrea ☐ · live ☐
 Trigger: customer subscribes to email marketing. The newsletter form on osmossi.com tags new
 subscribers `newsletter-welcome`.
 Discount: **WELCOME10**: 10% off, one use per customer, segment "Customers who haven't
-purchased", doesn't combine with other discounts.
+purchased". It combines with sales on *other* pieces, but never with another discount on the
+same piece (Shopify applies one discount per piece).
 Footer: `docs/lead-capture/email-footer.md` on every email.
 Links: `https://www.osmossi.com/...?discount=WELCOME10&utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-N`.
 `discount=WELCOME10` makes the store apply the code at checkout automatically (kept 14 days in
@@ -37,6 +38,9 @@ Three pieces our community loves (replace any that sold out):
 - **Macuira Bag – Black**: about 37 hours of Wayuu weaving.
 
 Free U.S. shipping on orders from $70 · Free 15-day returns · Pay in 4 with Shop Pay
+
+<small>WELCOME10 is valid on your first order, once per customer. It doesn't combine with other
+discounts on the same piece: pieces already on sale keep their sale price.</small>
 
 Con cariño,
 Osmossi
