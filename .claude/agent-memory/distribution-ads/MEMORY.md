@@ -32,6 +32,8 @@
 
 - 2026-11-30: WELCOME10 changed to combine with product discounts (Juan Pablo). Shopify applies one product discount per piece. A code can only sit next to a sale in the same order if BOTH are set to combine with product discounts, so set future sales that way. Customers are told: "WELCOME10 doesn't combine with other discounts on the same piece."
 
+- 2026-11-30: the sign-up function tags returning buyers `newsletter-returning` (no WELCOME10). Customers get the same "Gracias" either way, so the form can't reveal who has ordered. Welcome automation: condition on orders = 0 → WELCOME10 series, else the "Welcome back" email. The bag note says WELCOME10 is first-order only.
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Form go-live: Andrea turns on the Shopify Email welcome automation, test once more, then Publish.

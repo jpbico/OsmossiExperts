@@ -1,8 +1,19 @@
 # Welcome series (Shopify Email automation "Welcome new subscribers with a discount")
 
 Status: draft · approved by Andrea ☐ · live ☐
-Trigger: customer subscribes to email marketing. The newsletter form on osmossi.com tags new
-subscribers `newsletter-welcome`.
+Trigger: customer subscribes to email marketing. The newsletter form on osmossi.com tags each
+subscriber: `newsletter-welcome` if she has **no orders**, `newsletter-returning` if she has
+ordered before.
+
+**Automation setup (Andrea):** right after the trigger, add a **condition**:
+"Customer › Number of orders **is equal to 0**" (or "Customer tags **contains**
+`newsletter-welcome`").
+- **Yes** → the 3 WELCOME10 emails below.
+- **No** → the "Welcome back" email at the end of this file (no code).
+
+If the editor doesn't offer conditions, build two automations. In the first, the WELCOME10
+emails go only to customers tagged `newsletter-welcome`. In the second, the welcome-back email
+goes to customers tagged `newsletter-returning`.
 Discount: **WELCOME10**: 10% off, one use per customer, segment "Customers who haven't
 purchased". It combines with sales on *other* pieces, but never with another discount on the
 same piece (Shopify applies one discount per piece).
@@ -83,3 +94,33 @@ Questions about a piece, its size or the gift box? Write us on WhatsApp, we answ
 or Spanish: [Chat with us](https://wa.me/17282273544?text=Hola%20Osmossi)
 
 [Find your piece →](https://www.osmossi.com/shop?discount=WELCOME10&utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=email-3)
+
+---
+
+## Welcome back (returning customers, no code)
+
+Status: draft · approved by Andrea ☐ · live ☐
+Sent to subscribers who have ordered before (tag `newsletter-returning`). It has no discount,
+because WELCOME10 is for first orders only.
+
+- **Subject:** Welcome back to Osmossi 🤍
+- **Preview text:** Thank you for being part of our story.
+- **Image:** a worn lifestyle photo of a current hero piece (real photo, in stock).
+
+Hola{{ customer.first_name | prepend: " " }},
+
+Thank you for joining our list, and for having already chosen a piece made by hand in Colombia.
+It means a lot to us and to the artisans behind every row.
+
+From now on you'll be the first to hear about new pieces, the stories of the hands that make
+them, and our seasonal moments.
+
+[See what's new →](https://www.osmossi.com/shop?utm_source=shopify-email&utm_medium=email&utm_campaign=welcome&utm_content=welcome-back)
+
+Loving your piece? We'd love to see it. Tag us **@osmossi**, or reply to this email with a photo. 🤍
+
+Free U.S. shipping on orders from $70 · Free 15-day returns · Pay in 4 with Shop Pay
+
+Con cariño,
+Osmossi
+
