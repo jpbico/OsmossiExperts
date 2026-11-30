@@ -71,8 +71,11 @@ The same name is used for organic posts and the Meta campaign, so both roll up t
 - **WhatsApp Business:** +1 728-227-3544 (the store's WhatsApp button already uses it).
 - **Sign-up offer:** 10% off the first order (approved by Juan Pablo on 2026-11-29). It is a
   welcome code for new subscribers, not a store-wide sale. Code **WELCOME10**: segment
-  "Customers who haven't purchased", one use per customer, starts the day the sign-up form
-  goes live. The form is built (storefront branch `claude/newsletter-signup`). Setup steps:
+  "Customers who haven't purchased", one use per customer, created 2026-11-30 (Shopify
+  gid://shopify/DiscountCodeNode/1669740003626, active from 2026-11-30 4:35 pm ET, no end date,
+  combines with shipping discounts only). The sign-up form is merged into the storefront `main`
+  and the `newsletter-signup` function is deployed; tested OK 2026-11-30. Live on osmossi.com
+  after Publish. Setup steps:
   `docs/distribution-setup.md`.
 - **Email footer:** store address + legal disclaimer, `docs/lead-capture/email-footer.md`.
 

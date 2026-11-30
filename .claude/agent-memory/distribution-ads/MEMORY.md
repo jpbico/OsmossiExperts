@@ -23,9 +23,14 @@
 - Creator affiliate commission: 10%.
 - Email footer: store address + Osmossi disclaimers (docs/lead-capture/email-footer.md).
 
+## 2026-11-30
+- Form merged to storefront main. Lovable does NOT deploy edge functions synced from GitHub: a changed function needs one short Lovable chat message "Deploy the existing edge function <name>... do not change code" (about 0.4 credits).
+- Test sign-up OK: the customer was created SUBSCRIBED with tags newsletter-welcome, signup-footer, lang-en. Test customer: juanpabloamtest1@live.com (to delete once confirmed).
+- WELCOME10 created (DiscountCodeNode/1669740003626): 10%, all products, segment "Customers who haven't purchased", once per customer, combines with shipping only, starts 2026-11-30.
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
-- Form go-live: Shopify app scopes read/write_customers, merge, publish. Then create WELCOME10.
+- Form go-live: Andrea turns on the Shopify Email welcome automation, test once more, then Publish.
 - Shopify Email welcome flow (Andrea).
 - Creator fee cap.
 - ERP publisher: Pinterest Standard access, Meta system user, access to the ERP repo.
