@@ -51,6 +51,8 @@ Before proposing a price, discount, bundle or "free" add-on:
    - Lowest price that keeps 30% (interim): (landed cost + $12) ÷ 0.67. For example, an Opalo bum
      bag with Shopify cost $232.95 has a landed cost of about $305 and must sell for at least about
      **$473**, which is at most ~5% off $499. Opalo mini bags and Pausayu pieces have far more room.
+   - Approved exceptions are listed in `context/business.md` (e.g. WELCOME10 on Opalo bum bags, ~26%).
+     Report them, but don't flag them.
    - Stack the offers that can apply together: a sale or WELCOME10 (one per piece), plus creator
      commission, plus shipping Osmossi pays.
 

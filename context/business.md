@@ -42,7 +42,7 @@ overwritten the Shopify cost with the total cost.
   | Cost | Interim assumption | Basis |
   |---|---|---|
   | Duties | +12.5% of Shopify cost | Section 301 tariff on Colombian goods since 2026-07-24; assumes 0% normal duty under the U.S.–Colombia TPA (`docs/research/06-threats-and-risks.md`) |
-  | Inbound freight, broker and per-package fees | +15% of Shopify cost | Assumption; replace with ERP actuals |
+  | Inbound freight, broker and per-package fees | +15% of Shopify cost | Working assumption confirmed by Juan Pablo (2026-12-02) until better data |
   | Packaging (pouch, hummingbird gift box, wrap, tag) | +$8 per unit | Assumption; replace with ERP actuals |
   | Outbound shipping paid by Osmossi | $12 per order | Assumption; free U.S. shipping from $70 |
   | Payment fees | 3% of the price paid | Shop Pay / card processing, approximate |
@@ -55,6 +55,9 @@ overwritten the Shopify cost with the total cost.
   them, which the ERP program should say.
 - Where Shopify has no cost (2026-12-02: Full Moon Bag, the three placemat sets), say so and
   don't estimate it.
+- **Approved exception:** WELCOME10 on Opalo bum bags gives about a 26% margin (interim). Juan
+  Pablo accepts this as the cost of first sales (2026-12-02). Report it, but don't flag it as a
+  breach. Any other offer below 30% still needs his yes.
 
 ## Goals
 - Revenue: **$5,000–6,000 per month**, growing **10–20% year over year**.
