@@ -33,12 +33,28 @@ A 10–15% swing can wipe out a promotion's margin.
 
 ## Margin check (`growth-planner`)
 Before proposing a price, discount, bundle or "free" add-on:
-1. Get the piece's **unit cost** from the partners. TODO(input): unit costs per product and supplier.
-2. **Landed cost** = unit cost + duties (normal HTS rate or TPA preference, plus Section 301 12.5%
-   if it applies) + freight + broker and per-package fees + payment fees (Shop Pay ~3%).
-3. **Margin after offer** = (price − discount − landed cost − shipping we pay) ÷ (price − discount).
-4. Flag any offer that drops margin below the floor. TODO(input): minimum margin (still pending
-   from Juan Pablo, see `docs/plans/2026-11-decisions.md`).
+1. Get the piece's **unit cost** from Shopify: `graphql_query` on the variant's
+   `inventoryItem { unitCost { amount currencyCode } }`. Look up the product first; never guess IDs.
+   If a variant has no cost, say so and don't estimate it. On 2026-12-02 these were missing: Full Moon
+   Bag (pau022), Gold Key placemat set of 4 (pau001x4), Carmen Gold Blue placemat set of 4
+   (pau002x4), Gold Rainbow placemat set of 6 (pau023x6).
+2. Check the **costing mode** in `context/business.md` ("Costs and margin").
+   - **INTERIM** (today): the Shopify cost is product cost only. Landed cost per unit = Shopify cost × 1.275
+     (duties 12.5% + freight and fees 15%) + $8 packaging.
+   - **FULL** (after the ERP costing program): the Shopify cost is the total cost; add nothing
+     for duties, freight or packaging.
+3. **Margin after offer** = (price paid − landed cost − $12 outbound shipping − 3% payment fees) ÷
+   price paid, where price paid = price after the sale or code. Label every result
+   "interim assumption" while the mode is INTERIM.
+4. **Minimum margin: 30%** (Juan Pablo, 2026-12-02). Flag any price, offer, bundle or creator deal
+   that drops the margin after the offer below 30%.
+   - Lowest price that keeps 30% (interim): (landed cost + $12) ÷ 0.67. For example, an Opalo bum
+     bag with Shopify cost $232.95 has a landed cost of about $305 and must sell for at least about
+     **$473**, which is at most ~5% off $499. Opalo mini bags and Pausayu pieces have far more room.
+   - Approved exceptions are listed in `context/business.md` (e.g. WELCOME10 on Opalo bum bags, ~26%).
+     Report them, but don't flag them.
+   - Stack the offers that can apply together: a sale or WELCOME10 (one per piece), plus creator
+     commission, plus shipping Osmossi pays.
 
 ## Output
 - Trade check: `No change since <date>`, or a list of changes (date, rule, source URL, likely

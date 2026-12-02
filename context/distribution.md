@@ -84,6 +84,10 @@ The same name is used for organic posts and the Meta campaign, so both roll up t
 - Micro creators (5K–50K followers) who can promote handcrafted Latin American luxury goods:
   Latina, fashion, lifestyle, motherhood and home creators, ideally in Miami, Fort Lauderdale,
   Boca or Los Angeles.
-- Offer: a mix of a gifted piece, a fee and an affiliate code. Affiliate commission: **10%**
-  of sales made with the creator's code (2026-11-29). TODO(input): fee cap per creator.
+- Offer: a gifted piece (if approved) and an affiliate code. **Pay cap: at most 5% of the
+  revenue from the sales a creator brings or converts** (Juan Pablo, 2026-12-02). In practice that
+  is a 5% commission on attributed sales and no upfront cash fee; it replaces the 10% commission of
+  2026-11-29. **The gifted piece's cost counts toward the cap**: commission starts only after 5% of
+  attributed sales has covered the piece's landed cost (`context/business.md`). So gift Pausayu
+  pieces by default.
   Terms: see the `creator-outreach` skill. Every fee, gift and agreement needs Juan Pablo's yes.

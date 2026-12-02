@@ -40,7 +40,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 1 Market | `trend-scout` | Trends (Pinterest, Google, Etsy, Amazon, Instagram) and holidays into the ERP | market-intelligence | none | Built |
 | 1 Market | `audience-insights` | The U.S. Latina buyer: values, channels, segments, objections | market-intelligence | none | Built |
 | 1 Market | `price-benchmark` | Osmossi's prices vs comparable bags; mid-to-premium check | market-intelligence | growth-planner | Built |
-| 1 Market | **`trade-cost-watch`** (new) | Weekly trade-rule check plus landed-cost margin check | market-intelligence | growth-planner | Built, inputs pending (unit costs, margin floor) |
+| 1 Market | **`trade-cost-watch`** (new) | Weekly trade-rule check plus landed-cost margin check | market-intelligence | growth-planner | Built (costs from Shopify, 30% margin floor) |
 | 2 Plan | `monthly-marketing-plan` | Month plan in the ERP format, now with a risks line | growth-planner | none | Built |
 | 2 Plan | `hero-product-picker` | Hero products, in stock, Opalo first | growth-planner | distribution-ads | Built |
 | 2 Plan | `gift-guide-bundle-builder` | Gift guides by recipient and price; bundles | growth-planner | content-studio | Built, inputs pending |
@@ -53,7 +53,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 3 Content | **`authenticity-storytelling`** (new) | Proof of craft, credit to communities, handmade-vs-machine education | content-studio | store-conversion, distribution-ads | Built |
 | 4 Attract | `content-calendar-scheduler` | ERP calendar slots, UTMs, weekly mix check | distribution-ads | none | Built |
 | 4 Attract | `meta-campaign-builder` | Meta campaign specs with benchmarks and URL parameters | distribution-ads | none | Built, inputs pending |
-| 4 Attract | `creator-outreach` | Micro creators, offer mix, briefs with disclosure | distribution-ads | none | Built, inputs pending (fee cap) |
+| 4 Attract | `creator-outreach` | Micro creators, offer mix, briefs with disclosure | distribution-ads | none | Built (pay cap 5% of attributed revenue) |
 | 4 Attract | `lead-capture` | WELCOME10, sign-up form, welcome emails, WhatsApp opt-in | distribution-ads | store-conversion | Built |
 | 5 Convert | `product-page-optimizer` (redefined) | Product pages: proof block, origin, FAQs, reviews, SEO | store-conversion | none | Outline |
 | 5 Convert | `trust-offer-audit` | Trust signals and offers vs competitors | store-conversion | none | Outline |
@@ -94,8 +94,12 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
   and the weekly cycle.
 
 ## Open inputs that block skills
-- `trade-cost-watch`: unit costs per product and supplier; the minimum margin (Juan Pablo).
-- `creator-outreach`: the fee cap per creator.
+- `trade-cost-watch`: **resolved 2026-12-02**. Unit costs come from Shopify, and the minimum margin
+  is 30%. Still open: costs missing for Full Moon Bag and the three placemat sets, and whether the
+  Shopify cost already includes freight and duties.
+- `creator-outreach`: **pay cap set 2026-12-02**. At most 5% of the revenue a creator brings, so
+  commission is 5% and there's no upfront fee. A gifted piece counts toward the cap, so commission
+  starts once 5% of attributed sales covers the piece's cost.
 - `gift-guide-bundle-builder`, `meta-campaign-builder`: see their `TODO(input)` lines.
 - Outline skills are completed when their agents are built (Store Conversion, Insights, Loyalty,
   Marketing Lead).
