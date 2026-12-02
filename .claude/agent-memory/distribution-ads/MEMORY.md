@@ -40,9 +40,10 @@
 
 - 2026-12-02 (Juan Pablo): creator pay is at most 5% of the revenue they bring or convert, so commission is 5% and there's no upfront fee. Minimum margin is 30%. Unit costs are in Shopify (inventoryItem.unitCost).
 
+- 2026-12-02 (Juan Pablo): a gifted piece counts toward the creator's 5%, so commission starts only after 5% of attributed sales has covered the piece's landed cost. Gift Pausayu pieces by default.
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Andrea: turn on the welcome automation (condition orders = 0 → WELCOME10 series, else Welcome back). Sign-ups before that get no welcome email.
 - Shopify Email welcome flow (Andrea).
-- Does a gifted piece's cost count toward the 5% creator cap?
 - ERP publisher: Pinterest Standard access, Meta system user, access to the ERP repo.

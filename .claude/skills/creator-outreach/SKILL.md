@@ -1,6 +1,6 @@
 ---
 name: creator-outreach
-description: Shortlist micro creators (5K-50K followers) who can promote handcrafted Latin American luxury goods, propose an offer within the pay cap (at most 5% of the revenue they bring, paid as commission on an affiliate code; gifted piece if approved), and draft outreach DMs and briefs for a partner to send. Use when planning collaborations or every two weeks to refresh the list.
+description: Shortlist micro creators (5K-50K followers) who can promote handcrafted Latin American luxury goods, propose an offer within the pay cap (at most 5% of the revenue they bring; the gifted piece's cost counts first, then commission on an affiliate code), and draft outreach DMs and briefs for a partner to send. Use when planning collaborations or every two weeks to refresh the list.
 ---
 
 # creator-outreach
@@ -28,7 +28,12 @@ Owner agent: `distribution-ads`. Reference: `context/distribution.md` (Creators)
    - **Cap on what we pay (Juan Pablo, 2026-12-02):** a creator's total pay is **at most 5% of the revenue from the sales they bring or convert** (tracked by their code and UTM). That means:
      - **Commission: 5%** of attributed sales. This replaces the 10% agreed on 2026-11-29, because 10% would break the cap.
      - **No upfront cash fee.** Any fixed amount must fit inside the 5% of sales actually attributed, so pay it after the sales, as part of the commission.
-     - TODO(input): does the cost of a gifted piece count toward the 5% cap? An Opalo bag costs about $233, so it would need about $4,660 in attributed sales to fit.
+     - **A gifted piece counts toward the 5%** (Juan Pablo, 2026-12-02). Its cost is the landed cost from `context/business.md` (interim: Shopify cost × 1.275 + $8). The creator earns commission **only after** 5% of attributed sales has covered that cost. Examples (interim):
+       - Pausayu Macuira (~$58 landed): commission starts after ~$1,160 in sales.
+       - Pompoms or Camila (~$45): after ~$900.
+       - Opalo bum bag (~$305): after ~$6,100.
+
+       So gift Pausayu pieces by default, and propose Opalo gifts only for creators with proven sales.
    - **Affiliate code:** for example `<NAME>10`, 10% off for their followers (a customer discount, not creator pay), plus the 5% commission above. Track it with the code, and UTM `utm_source=<handle>&utm_medium=creator`. Consider the free Shopify Collabs app to manage codes and payouts.
    - **Usage rights:** ask permission to reshare and to run their Reel as a partnership ad for 30 days. Always written; always Juan Pablo's yes on terms.
 4. **Draft the outreach.** Write a first DM (short and warm; English with a Spanish touch if it suits them; why them, what Osmossi is, the offer, no pressure), one follow-up 5–7 days later, and a one-page brief:

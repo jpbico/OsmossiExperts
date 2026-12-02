@@ -98,8 +98,8 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
   is 30%. Still open: costs missing for Full Moon Bag and the three placemat sets, and whether the
   Shopify cost already includes freight and duties.
 - `creator-outreach`: **pay cap set 2026-12-02**. At most 5% of the revenue a creator brings, so
-  commission is 5% and there's no upfront fee. Still open: whether a gifted piece counts toward the
-  cap.
+  commission is 5% and there's no upfront fee. A gifted piece counts toward the cap, so commission
+  starts once 5% of attributed sales covers the piece's cost.
 - `gift-guide-bundle-builder`, `meta-campaign-builder`: see their `TODO(input)` lines.
 - Outline skills are completed when their agents are built (Store Conversion, Insights, Loyalty,
   Marketing Lead).

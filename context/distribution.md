@@ -87,5 +87,7 @@ The same name is used for organic posts and the Meta campaign, so both roll up t
 - Offer: a gifted piece (if approved) and an affiliate code. **Pay cap: at most 5% of the
   revenue from the sales a creator brings or converts** (Juan Pablo, 2026-12-02). In practice that
   is a 5% commission on attributed sales and no upfront cash fee; it replaces the 10% commission of
-  2026-11-29. TODO(input): whether a gifted piece's cost counts toward the cap.
+  2026-11-29. **The gifted piece's cost counts toward the cap**: commission starts only after 5% of
+  attributed sales has covered the piece's landed cost (`context/business.md`). So gift Pausayu
+  pieces by default.
   Terms: see the `creator-outreach` skill. Every fee, gift and agreement needs Juan Pablo's yes.
