@@ -38,16 +38,19 @@ Before proposing a price, discount, bundle or "free" add-on:
    If a variant has no cost, say so and don't estimate it. On 2026-12-02 these were missing: Full Moon
    Bag (pau022), Gold Key placemat set of 4 (pau001x4), Carmen Gold Blue placemat set of 4
    (pau002x4), Gold Rainbow placemat set of 6 (pau023x6).
-   TODO(input): confirm whether the Shopify cost already includes freight and duties. Until a
-   partner confirms, treat it as the product cost only and add the items in step 2.
-2. **Landed cost** = unit cost + duties (normal HTS rate or TPA preference, plus Section 301 12.5%
-   if it applies) + freight + broker and per-package fees + payment fees (Shop Pay ~3%).
-3. **Margin after offer** = (price − discount − landed cost − shipping we pay) ÷ (price − discount).
+2. Check the **costing mode** in `context/business.md` ("Costs and margin").
+   - **INTERIM** (today): the Shopify cost is product cost only. Landed cost per unit = Shopify cost × 1.275
+     (duties 12.5% + freight and fees 15%) + $8 packaging.
+   - **FULL** (after the ERP costing program): the Shopify cost is the total cost; add nothing
+     for duties, freight or packaging.
+3. **Margin after offer** = (price paid − landed cost − $12 outbound shipping − 3% payment fees) ÷
+   price paid, where price paid = price after the sale or code. Label every result
+   "interim assumption" while the mode is INTERIM.
 4. **Minimum margin: 30%** (Juan Pablo, 2026-12-02). Flag any price, offer, bundle or creator deal
    that drops the margin after the offer below 30%.
-   - Quick ceiling: the lowest price that keeps 30% is landed cost ÷ 0.70. For example, an Opalo bum
-     bag with Shopify cost $232.95 must sell for at least about **$333** before any duties or fees are
-     added. That's at most ~33% off $499.
+   - Lowest price that keeps 30% (interim): (landed cost + $12) ÷ 0.67. For example, an Opalo bum
+     bag with Shopify cost $232.95 has a landed cost of about $305 and must sell for at least about
+     **$473**, which is at most ~5% off $499. Opalo mini bags and Pausayu pieces have far more room.
    - Stack the offers that can apply together: a sale or WELCOME10 (one per piece), plus creator
      commission, plus shipping Osmossi pays.
 
