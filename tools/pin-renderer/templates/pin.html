@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: "Playfair Display"; font-weight: 400;
+    src: url("../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Lora"; font-weight: 400;
+    src: url("../node_modules/@fontsource/lora/files/lora-latin-400-normal.woff2") format("woff2"); }
+  /* Brand colors (context/brand.md) */
+  :root { --sand:#D6C2A1; --green:#3E5139; --navy:#243A4A; --gold:#C79A2E; }
+  html,body { margin:0; padding:0; }
+  .pin { width:1000px; height:1500px; position:relative; overflow:hidden; background:var(--sand); }
+  .photo { position:absolute; inset:0 0 auto 0; height:1013px;
+           background:url("{{photo}}") center/cover no-repeat; }
+  .band { position:absolute; left:0; right:0; bottom:0; height:487px; background:var(--sand); }
+  .overlay { position:absolute; left:80px; top:1063px; width:760px;
+             font-family:"Playfair Display"; font-size:87px; line-height:0.93; color:var(--navy); }
+  .rule { position:absolute; left:88px; top:1308px; width:349px; height:7px; background:var(--green); }
+  .sub { position:absolute; left:88px; top:1380px; font-family:"Lora"; font-size:30px; color:var(--navy); }
+  .logo { position:absolute; right:80px; top:1343px; width:353px; }
+</style></head>
+<body><div class="page pin">
+  <div class="photo"></div><div class="band"></div>
+  <div class="overlay">{{overlay}}</div>
+  <div class="rule"></div>
+  <div class="sub">{{subline}}</div>
+  <img class="logo" src="../assets/osmossi-logo-wordmark.png" alt="">
+</div></body></html>
