@@ -44,6 +44,9 @@ Learn the market → plan the offer → create content → attract buyers → co
 - `context/market-watchlist.md`: competitors, hashtags, moments calendar
 - `context/distribution.md`: posting cadence and times, UTM convention, Meta facts, lead offer, creators
 
+Background research (the *why* behind the context; `context/` wins if they disagree):
+`docs/research/README.md`: market, customers, competitors, trends, social content, threats and risks.
+
 Sections marked `TODO(input)` are still waiting on answers from the partners. Agents must not
 invent facts to fill them; they say what is missing instead.
 
