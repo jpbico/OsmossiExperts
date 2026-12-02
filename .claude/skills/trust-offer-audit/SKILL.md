@@ -15,3 +15,7 @@ TODO(input)
 
 ## Output format
 TODO(input)
+
+## Research basis (docs/research, 2026-12-02)
+- Compare against competitors' current offers from the latest `competitor-scan` (`03`). Keep offers targeted; never answer with a sitewide sale.
+- Trust signals that matter for this buyer: reviews and real-customer photos (46% are more likely to buy with reviews, `02`), a WhatsApp contact, clear origin and returns.

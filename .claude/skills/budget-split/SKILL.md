@@ -5,7 +5,7 @@ description: Propose how to split Osmossi's marketing effort and money between o
 
 # budget-split
 
-Owner agent: `growth-planner`.
+Owner agent: `growth-planner`. Also used by: `distribution-ads`.
 
 ## Budget (agreed 2026-11-19)
 - **Paid:** $5/day (about $150/month) for boosting posts. Each boost campaign needs Juan
@@ -29,3 +29,7 @@ Owner agent: `growth-planner`.
 
 | Campaign | Post | Dates | Daily | Total | Audience | Goal | Approval |
 |---|---|---|---|---|---|---|---|
+
+## Research basis (docs/research, 2026-12-02)
+- Benchmarks (`05-social-media-content.md`): U.S. e-commerce Meta CPM ~$14–23, cost per purchase ~$36–40. On $5/day, paid is an **amplifier** of proven organic posts, not the engine.
+- Put organic effort first: Reels (reach) plus carousels (saves) plus Pinterest (search). Retargeting comes once there is site traffic.

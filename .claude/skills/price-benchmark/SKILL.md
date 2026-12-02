@@ -5,7 +5,7 @@ description: Compare Osmossi bag prices with comparable bags at Coper Shop, Lomb
 
 # price-benchmark
 
-Owner agent: `market-intelligence`. Runs monthly or on request.
+Owner agent: `market-intelligence`. Also used by: `growth-planner`. Runs monthly or on request.
 
 ## Inputs
 - Osmossi bags with live prices: Shopify `graphql_query` (e.g. `products(first: 50, query: "product_type:'Handwoven Bags' AND status:active")` with `title handle totalInventory priceRangeV2`)
@@ -41,3 +41,8 @@ Followed by sources (URL and date for each competitor price).
 - This skill **proposes**; it never changes a price. Price changes are an approval gate
   (Juan Pablo).
 - If fewer than 3 comparable competitor bags exist for a type, say so instead of computing a median.
+
+## Research basis (docs/research, 2026-12-02)
+- Osmossi sits mid-to-premium: woven bags $169–229, above the Wayuu specialists (~$100–160); beaded bags $467–499, above Perla Caribe (~$375) (`03-competitors.md`).
+- Compare **regular** prices and note discounts separately; competitors run deep sales.
+- `growth-planner` uses the latest benchmark when proposing prices, bundles or offers, together with `trade-cost-watch` for margin.

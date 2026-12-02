@@ -30,3 +30,7 @@ better one.
 3. Copy from `brand-voice-copy` (title under 100 characters, keyword description, no emojis).
 4. Link: `https://www.osmossi.com/product/<handle>?utm_source=pinterest&utm_medium=organic&utm_campaign=<yyyy-mm-theme>`.
 5. Seasonal Pins go up **at least 4–6 weeks before** the moment (Pinterest surfaces them slowly).
+
+## Research basis (docs/research, 2026-12-02)
+- Pinterest is a slow search engine: publish gift and seasonal Pins 4–6 weeks ahead (`04`, `05`).
+- Authenticity and "how to tell handmade" Pins answer real searches and keep sending traffic (`04` opportunity #1).

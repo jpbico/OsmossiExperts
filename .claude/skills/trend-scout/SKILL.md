@@ -40,3 +40,8 @@ Owner agent: `market-intelligence`. Runs weekly and writes to the ERP Trends boa
 ## Rules
 - Every trend has a source URL. No source, no trend.
 - At most 5 new trends per week: keep the ones Osmossi can act on.
+
+## Research basis (docs/research, 2026-12-02)
+- Structural trends to keep in view (`04-trends-and-opportunities.md`): ethical and artisan goods grow fastest (~12–14%/yr); beaded and artisan bags peak before summer; culture is a reason to buy; shopping moves to social and online.
+- Pinterest needs 4–6 weeks: flag spring/summer beaded-bag and gifting trends early.
+- Treat a single Pinterest pin or board as a signal, not data. Confirm with Pinterest Trends or Google Trends before it goes into a plan.

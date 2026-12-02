@@ -53,3 +53,7 @@ Then the DM drafts and the brief.
 - Never send, follow, like or comment. A partner sends from the Osmossi account.
 - Gifts and fees are spend. Agreements are terms. Both are Juan Pablo's yes. Check stock before promising a piece.
 - Don't invent follower counts or engagement. If you can't see it publicly, write "unknown".
+
+## Research basis (docs/research, 2026-12-02)
+- Consumers trust the creators they follow more than celebrity deals (`04`, `05`), so prefer micro creators who look like the buyer.
+- Every brief includes the FTC disclosure (#ad or the paid-partnership label) and the `authenticity-storytelling` guardrails (no unconfirmed impact claims).

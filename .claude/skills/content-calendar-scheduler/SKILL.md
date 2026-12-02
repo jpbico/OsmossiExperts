@@ -51,3 +51,7 @@ Questions: …
 ## Rules
 - `requested_by` is the partner who asked for the run; if unclear, don't write, ask in the report.
 - Posting stays manual until the publishing automation is live (`docs/distribution-setup.md`); after that, only `ready` posts publish.
+
+## Research basis (docs/research, 2026-12-02)
+- Check each week's mix: about 60–70% Reels and 20–30% carousels, and at least one authenticity post (`05`).
+- Pins for gifting moments go up 4–6 weeks ahead. Stories every day with a link sticker on offer days.

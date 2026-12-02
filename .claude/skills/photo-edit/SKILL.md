@@ -36,3 +36,7 @@ Hook → detail close-up → worn or used → origin → logo + "Shop at osmossi
 
 ## Never
 Alter the product's shape, pattern or color; recolor or stretch the logo; use other fonts.
+
+## Research basis (docs/research, 2026-12-02)
+- Close-ups of beadwork and weaving are proof points, so include at least one macro per product carousel (`authenticity-storytelling`).
+- Carousels earn the most saves and views. The cover and every slide must stand alone, because Instagram can resurface a later slide (`05`).

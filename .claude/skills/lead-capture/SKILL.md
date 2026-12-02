@@ -5,7 +5,7 @@ description: Design and maintain Osmossi's owned-audience capture - the 10% firs
 
 # lead-capture
 
-Owner agent: `distribution-ads`. Reference: `context/distribution.md` (Owned audiences), setup steps in `docs/distribution-setup.md`.
+Owner agent: `distribution-ads`. Also used by: `store-conversion`. Reference: `context/distribution.md` (Owned audiences), setup steps in `docs/distribution-setup.md`.
 
 ## The offer (approved by Juan Pablo, 2026-11-29)
 - **10% off the first order** for new email subscribers.
@@ -43,3 +43,8 @@ Owner agent: `distribution-ads`. Reference: `context/distribution.md` (Owned aud
 - Creating or changing the discount is Juan Pablo's call. Sending emails or broadcasts is Andrea's. Changing the website is a partner's call (Lovable).
 - Email needs clear opt-in. Every email has unsubscribe and the footer in `docs/lead-capture/email-footer.md` (business address + disclaimers).
 - WhatsApp: message only people who wrote first or ticked the WhatsApp box.
+
+## Research basis (docs/research, 2026-12-02)
+- WELCOME10 matches the category standard (Lombia and Coper Shop give 10% for sign-ups), so don't go deeper. Compete on story and service instead (`03`).
+- WhatsApp is a primary channel for this buyer (53%; 70% of Spanish-dominant), so keep WhatsApp opt-in alongside email (`02`).
+- `store-conversion` uses this skill for the on-site form and pop-up.

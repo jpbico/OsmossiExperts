@@ -28,3 +28,8 @@ Owner agent: `market-intelligence`. Runs monthly (first week) or on request.
 ## Rules
 - Quote public text only, never names or handles of private people.
 - Do not edit `context/audience.md` without approval.
+
+## Research basis (docs/research, 2026-12-02)
+- Start from `02-target-customers.md` (segments, objections, channel use) and refresh it. Don't re-research what is already cited there.
+- Key facts: 62% of Hispanic U.S. adults use Instagram; WhatsApp 53% (70% of Spanish-dominant); 30% of Hispanic retail dollars were spent online in 2025; 63% prefer brands that reflect their culture.
+- Track the four segments: proud self-gifter (core), gift giver, host/home lover, conscious buyer.

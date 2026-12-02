@@ -62,3 +62,8 @@ one or two things a month so the effect stays readable. Record the change in `do
 Same structure as the November 2026 ERP plan:
 - **topic:** "<Theme> — <one-sentence goal>. <N> feed posts (<days>), daily Stories, building toward <moments with dates>."
 - **subjects:** three subjects · Funnel · Mix (with post numbers) and formats · Conversion rules · KPI targets · Weekly review · Decisions pending.
+
+## Research basis (docs/research, 2026-12-02)
+- Build each plan on the research priorities (`docs/research/README.md`): proof of craft, culture-led moments, gifting and home as core demand, and a premium stance (no blanket discounts).
+- The post mix should land near 60–70% Reels and 20–30% carousels, with at least one authenticity post a week (`05`).
+- Add a **risks** line every month: trade changes (`trade-cost-watch`), low stock on hero pieces, claims to confirm (`06`).

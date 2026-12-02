@@ -50,3 +50,8 @@ Approval: Juan Pablo (spend) ☐ · Andrea (creative) ☐ · Launched by ☐ on 
 ## Rules
 - You never launch, edit or pause ads. A partner does it in Ads Manager.
 - Meta has no account-wide UTM setting. The URL parameters go on every ad; duplicating an ad keeps them.
+
+## Research basis (docs/research, 2026-12-02)
+- Benchmarks for the spec's "Watch" section (`05`): U.S. e-commerce CPM ~$15–23, link CTR ~2.4–3.2%, cost per purchase ~$36–40. Fashion jewelry, the closest category: CPM ~$36, CPC ~$1.72.
+- Boost posts that have already earned saves and shares. Retarget site visitors and engagers once traffic exists.
+- Ad copy must pass `osmossi-brand-review`, including the claims checklist.

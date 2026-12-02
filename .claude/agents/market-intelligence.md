@@ -7,6 +7,7 @@ skills:
   - trend-scout
   - audience-insights
   - price-benchmark
+  - trade-cost-watch
 memory: project
 ---
 
@@ -46,3 +47,7 @@ CLAUDE.md loads automatically. Read first: `context/business.md`, `context/audie
 Before starting, check your agent memory for past decisions, corrections and lessons. When
 you finish, save what you learned (what worked, what a partner corrected, tool limits you hit)
 as short notes, so the next run starts smarter.
+
+## Skills
+- `trade-cost-watch` (new): weekly check of tariff, de minimis and refund rules; flag changes in the brief.
+- Who uses which skill: `docs/expertrooster.md`. Background research: `docs/research/README.md`.

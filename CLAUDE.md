@@ -13,14 +13,17 @@ Learn the market → plan the offer → create content → attract buyers → co
 
 | # | Stage | Agent (`.claude/agents/`) | Skills (`.claude/skills/`) |
 |---|-------|---------------------------|----------------------------|
-| 0 | Orchestration | `marketing-lead` | runs the weekly cycle, routes work |
-| 1 | Understand the market | `market-intelligence` | competitor-scan, trend-scout, audience-insights, price-benchmark |
+| 0 | Orchestration | `marketing-lead` | weekly-growth-cycle (runs the weekly cycle, routes work) |
+| 1 | Understand the market | `market-intelligence` | competitor-scan, trend-scout, audience-insights, price-benchmark, trade-cost-watch |
 | 2 | Plan the offer | `growth-planner` | monthly-marketing-plan, hero-product-picker, gift-guide-bundle-builder, budget-split |
-| 3 | Create content | `content-studio` | brand-voice-copy, photo-edit, reel-editor, pinterest-pin-builder, osmossi-brand-review |
+| 3 | Create content | `content-studio` | brand-voice-copy, photo-edit, reel-editor, pinterest-pin-builder, osmossi-brand-review, authenticity-storytelling |
 | 4 | Attract buyers | `distribution-ads` | content-calendar-scheduler, meta-campaign-builder, creator-outreach, lead-capture |
 | 5 | Convert on the site | `store-conversion` | product-page-optimizer, trust-offer-audit, checkout-recovery, dm-sales-assistant |
 | 6 | Measure & learn | `insights` | weekly-kpi-report, funnel-diagnosis, ad-performance-review, test-log-next-bets |
 | 7 | Keep customers | `loyalty` | post-purchase-thank-you, review-ugc-request, repeat-referral-offer |
+
+Skills are shared between agents. Owners and the agents that load each skill are listed in
+`docs/expertrooster.md`.
 
 ## How the agents are built (Claude Code conventions)
 
