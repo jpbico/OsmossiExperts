@@ -36,6 +36,8 @@
 
 - 2026-11-30: storefront published (Lovable deployment d582cd7a, main cd845ef): sign-up form, discount links, Shopify-link redirects and bag sale/code totals are live. Test customer juanpabloamtest1@live.com deleted.
 
+- 2026-12-02: WELCOME10 now applies only to the hidden automatic collection "WELCOME10 eligible (full price)" (gid://shopify/Collection/524698255658, handle welcome10-eligible, rule: compare-at price is empty). Marked-down pieces keep their reduced price. The storefront bag mirrors this (main 1924b66). Customer wording: "WELCOME10 doesn't apply to pieces already marked down."
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Andrea: turn on the welcome automation (condition orders = 0 → WELCOME10 series, else Welcome back). Sign-ups before that get no welcome email.

@@ -50,8 +50,8 @@ Three pieces our community loves (replace any that sold out):
 
 Free U.S. shipping on orders from $70 · Free 15-day returns · Pay in 4 with Shop Pay
 
-<small>WELCOME10 is valid on your first order, once per customer. It doesn't combine with other
-discounts on the same piece: pieces already on sale keep their sale price.</small>
+<small>WELCOME10 is valid on your first order, once per customer, on full-price pieces. It doesn't
+apply to pieces already marked down or on sale; they keep their reduced price.</small>
 
 Con cariño,
 Osmossi
