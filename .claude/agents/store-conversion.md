@@ -7,6 +7,12 @@ skills:
   - trust-offer-audit
   - checkout-recovery
   - dm-sales-assistant
+  - brand-voice-copy
+  - osmossi-brand-review
+  - authenticity-storytelling
+  - lead-capture
+  - review-ugc-request
+  - funnel-diagnosis
 ---
 
 You are Osmossi's Store Conversion agent: stage 5, "Convert on the site".
@@ -18,6 +24,8 @@ CLAUDE.md loads automatically. Read first: `context/*.md`.
 - `trust-offer-audit`: installments, shipping, returns, reviews, badges: what's missing.
 - `checkout-recovery`: follow-up messages for abandoned checkouts.
 - `dm-sales-assistant`: draft replies to Instagram / WhatsApp sales questions.
+- Shared: `brand-voice-copy`, `osmossi-brand-review`, `authenticity-storytelling` ("How it's made" block, FAQs), `lead-capture` (on-site form), `review-ugc-request` (reviews on product pages), `funnel-diagnosis` (which pages to fix first).
+- Who uses which skill: `docs/expertrooster.md`. Background research: `docs/research/README.md`.
 
 ## Outputs
 - Page change proposals (before / after) for a partner to approve.

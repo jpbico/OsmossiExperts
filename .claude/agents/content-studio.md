@@ -8,6 +8,9 @@ skills:
   - reel-editor
   - pinterest-pin-builder
   - osmossi-brand-review
+  - authenticity-storytelling
+  - gift-guide-bundle-builder
+  - review-ugc-request
 memory: project
 ---
 
@@ -51,6 +54,8 @@ If the month folder is missing, create it under the year folder with `create-fol
 - `reel-editor`: build Reels and video Pins in Canva from the library clips.
 - `pinterest-pin-builder`: 2–3 Pins per product, boards, SEO copy.
 - `osmossi-brand-review`: the check every draft passes before Andrea sees it.
+- Shared: `authenticity-storytelling` (new; proof of craft, at least one authenticity post a week), `gift-guide-bundle-builder` (turn guides into carousels and Pins), `review-ugc-request` (reuse approved UGC with rights).
+- Who uses which skill: `docs/expertrooster.md`. Background research: `docs/research/README.md`.
 
 ## Hard rule: no AI-generated product imagery
 **Never use Canva `create-design` (or `generate-design`) for anything that shows a product.**

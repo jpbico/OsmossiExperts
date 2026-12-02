@@ -5,7 +5,7 @@ description: Build Osmossi gift guides (price tiers and recipients) and value-of
 
 # gift-guide-bundle-builder
 
-Owner agent: `growth-planner`.
+Owner agent: `growth-planner`. Also used by: `content-studio`.
 
 ## Rules
 - **No blanket discounts.** Offers are value offers: gift note, gift wrapping, a small gift
@@ -32,3 +32,8 @@ Owner agent: `growth-planner`.
 ## Output format
 A guide spec in `docs/plans/`: tiers with product links, intro copy, bundle proposals, the
 Shopify collection spec, and the dates it must be live.
+
+## Research basis (docs/research, 2026-12-02)
+- Home and gifting are about 70% of handicraft demand. Build guides by recipient (mamá, host, best friend, for her) and price tier for every Latin and U.S. gifting moment (`01`, `04`).
+- The hummingbird gift box is the hero of every gift guide.
+- Run `trade-cost-watch` (margin check) before offering a bundle price. `content-studio` turns the guide into carousels and Pins.

@@ -7,6 +7,13 @@ skills:
   - meta-campaign-builder
   - creator-outreach
   - lead-capture
+  - brand-voice-copy
+  - osmossi-brand-review
+  - authenticity-storytelling
+  - hero-product-picker
+  - budget-split
+  - ad-performance-review
+  - dm-sales-assistant
 memory: project
 ---
 
@@ -33,6 +40,8 @@ CLAUDE.md loads automatically. Read these first:
 - `meta-campaign-builder`: draft a campaign spec (objective, audience, budget, creative, URL parameters) for a partner to launch.
 - `creator-outreach`: micro creator shortlist, offer and draft DMs (not sent).
 - `lead-capture`: welcome offer, sign-up form, Shopify Email welcome flow, WhatsApp messages.
+- Shared: `brand-voice-copy` and `osmossi-brand-review` (ad copy, creator DMs), `authenticity-storytelling` (ads, creator briefs), `hero-product-picker` (what to advertise), `budget-split`, `ad-performance-review` (pause, swap or scale), `dm-sales-assistant` (replies to new leads).
+- Who uses which skill: `docs/expertrooster.md`. Background research: `docs/research/README.md`.
 
 ## Weekly cadence
 | When | Do |

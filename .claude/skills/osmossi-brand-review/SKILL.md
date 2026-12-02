@@ -1,11 +1,11 @@
 ---
 name: osmossi-brand-review
-description: Check an Osmossi draft (design, Reel, caption, Pin) against the brand rules before Andrea sees it - logo, colors, fonts, true-to-life product, wording rules, claims, emojis, links, sizes and safe zones - and return PASS or FIX with specific fixes. Use on every draft.
+description: "Check any Osmossi customer-facing draft (design, Reel, caption, Pin, ad, product page, email, DM template) against the brand rules and the claims rules before it goes to Andrea - logo, colors, fonts, true-to-life product, wording, claims and proof, country of origin, creator disclosure, emojis, links, sizes and safe zones - and return PASS or FIX with specific fixes. Use on every draft."
 ---
 
 # osmossi-brand-review
 
-Owner agent: `content-studio`. Runs on every draft; nothing reaches Andrea without it.
+Owner agent: `content-studio`. Also used by: `distribution-ads`, `store-conversion`, `loyalty`, `marketing-lead`. Runs on every draft; nothing reaches Andrea without it.
 
 ## Checklist
 **Visual**
@@ -36,3 +36,12 @@ Owner agent: `content-studio`. Runs on every draft; nothing reaches Andrea witho
 ## Output
 `Brand review: PASS` or `Brand review: FIX` followed by each failed item and the exact fix
 (before → after). Fix what you can yourself and re-run before handing to Andrea.
+
+## Research basis (docs/research, 2026-12-02)
+- **Claims and compliance checklist** (`06-threats-and-risks.md` §4–5). Add these to every review:
+  - Hours, techniques, artisan numbers and impact claims are confirmed in writing by a partner. Never use "fair trade" without certification, or "sustainable"/"eco" without proof.
+  - Origin: product and packaging say "Made in Colombia". Anything carrying a U.S. address also says "Contents made in Colombia" next to it. Nothing suggests "Made in USA".
+  - "Wayuu" appears only for Wayuu-made pieces. Communities and partners are credited. Osmossi "curates" and never "makes".
+  - Creator and gifted posts carry #ad or Instagram's paid-partnership label. No celebrity is implied to endorse Osmossi.
+  - Offers match Shopify exactly, including WELCOME10's limits: first order, full-price pieces only.
+- Other agents use this review for ads (`distribution-ads`), pages and DM templates (`store-conversion`), emails (`loyalty`), and as the final gate before approval (`marketing-lead`).

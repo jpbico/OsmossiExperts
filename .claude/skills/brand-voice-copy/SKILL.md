@@ -5,7 +5,7 @@ description: Write Osmossi captions, hashtags, alt text, Pinterest titles and de
 
 # brand-voice-copy
 
-Owner agent: `content-studio`.
+Owner agent: `content-studio`. Also used by: `distribution-ads`, `store-conversion`, `loyalty`.
 
 ## Inputs
 - The ERP post brief (goal, emotion, CTA, keywords), the product (ERP `search_products`), the
@@ -38,3 +38,9 @@ No hashtags or selling.
   craftsmanship, curated, roots, timeless, detail.
 - Never: "one of a kind", "last one", "we make", "cheap", "deal", "sale" (no blanket discounts),
   invented artisan facts, stereotypes or clichés about Latin American culture.
+
+## Research basis (docs/research, 2026-12-02)
+- Every piece of copy answers one of the buyer's two objections: "it's common" (prove the craft, see `authenticity-storytelling`) or "it's not stylish" (show it in U.S. life) (`02`).
+- Bilingual touches are an advantage: most competitors write English only (`04`).
+- Ask for a specific action: save, tag her, "1, 2 or 3?". Comments and shares drive reach (`05`).
+- Other agents use this skill for ad copy (`distribution-ads`), product pages and DMs (`store-conversion`) and emails (`loyalty`).

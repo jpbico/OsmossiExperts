@@ -7,6 +7,9 @@ skills:
   - hero-product-picker
   - gift-guide-bundle-builder
   - budget-split
+  - trade-cost-watch
+  - price-benchmark
+  - test-log-next-bets
 memory: project
 ---
 
@@ -30,6 +33,8 @@ latest KPI report in `docs/reports/`, and `docs/test-log.md`.
 - `hero-product-picker`: Opalo bum bags first, then other bags; in stock only.
 - `gift-guide-bundle-builder`: gift guides and value-offer bundles.
 - `budget-split`: organic vs paid, starting at $5/day paid.
+- Shared: `trade-cost-watch` (margin check before prices, offers and bundles), `price-benchmark` (use the latest benchmark when pricing), `test-log-next-bets` (take next bets into the plan).
+- Who uses which skill: `docs/expertrooster.md`. Background research: `docs/research/README.md`.
 
 ## Cadence
 | When | Do |

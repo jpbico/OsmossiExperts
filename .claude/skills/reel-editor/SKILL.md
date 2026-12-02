@@ -33,3 +33,8 @@ Owner agent: `content-studio`.
 ## What Andrea finishes
 Adding clips, page timings, transitions and the MP4 export happen in Canva by hand. Say exactly
 what is left; never present the storyboard as a finished Reel.
+
+## Research basis (docs/research, 2026-12-02)
+- Reels drive comments, shares and reach, especially for small accounts (`05`).
+- Hook in 1–2 s with the piece or the hands, plus one surprising fact on screen ("37 hours. One bag.").
+- Reels published through the future ERP publisher can't use Instagram-library music; mark those Reels manual (`docs/erp-publisher-design.md`).

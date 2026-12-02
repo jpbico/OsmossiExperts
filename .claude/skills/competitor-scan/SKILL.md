@@ -1,6 +1,6 @@
 ---
 name: competitor-scan
-description: Scan Osmossi's competitors (Coper Shop, Lombia, Helecho Collective, Maracuyá, Carteras Perla Caribe) on their websites and Instagram for new products, prices, offers and messaging. Use for the weekly market brief or when a competitor makes a move.
+description: "Scan Osmossi's direct competitors (Coper Shop, Lombia, Helecho Collective, Maracuyá, Carteras Perla Caribe) and indirect ones (NOVICA, Etsy/Amazon handmade, machine-made look-alikes) on their sites and Instagram - new products, prices, discount depth, sign-up offers, free-shipping thresholds and messaging. Use for the weekly market brief or when a competitor makes a move."
 ---
 
 # competitor-scan
@@ -32,3 +32,8 @@ At most 5 rows. If nothing changed, one line saying so.
 ## Rules
 - Read-only: no logins, follows, likes, messages or comments.
 - Report prices as listed, in USD, with the date seen.
+
+## Research basis (docs/research, 2026-12-02)
+- Baseline on 2026-12-02 (`03-competitors.md`): Lombia ~$130–161 a bag, 25% sitewide plus 10% for sign-ups, free shipping over $100; Coper Shop 10% for sign-ups; Helecho 20% off everything; Perla Caribe ~$375.
+- Record **discount depth and sign-up offers** every week. Discounting is the category norm, and Osmossi's premium stance depends on knowing it.
+- Also watch indirect threats: NOVICA, Etsy and Amazon handmade, and machine-made "Wayuu" look-alikes that set a low price anchor (`03`, `06` §3).

@@ -5,7 +5,7 @@ description: Choose Osmossi's hero products for a week or month. Opalo beaded bu
 
 # hero-product-picker
 
-Owner agent: `growth-planner`.
+Owner agent: `growth-planner`. Also used by: `distribution-ads`.
 
 ## Priority (set by Juan Pablo, 2026-11-19)
 1. **Opalo beaded bum bags** ($499): the hero line.
@@ -32,3 +32,7 @@ Owner agent: `growth-planner`.
 |---|---|---|---|---|
 
 Links go to the product page: `https://www.osmossi.com/product/<handle>` (storefront route).
+
+## Research basis (docs/research, 2026-12-02)
+- Home décor ($120–249) is a lower-risk first purchase. Consider one home hero in gifting months (`04` opportunity #5).
+- `distribution-ads` uses this skill to choose what to advertise. Never advertise a piece with less stock than the campaign needs.
