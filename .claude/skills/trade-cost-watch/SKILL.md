@@ -33,12 +33,23 @@ A 10–15% swing can wipe out a promotion's margin.
 
 ## Margin check (`growth-planner`)
 Before proposing a price, discount, bundle or "free" add-on:
-1. Get the piece's **unit cost** from the partners. TODO(input): unit costs per product and supplier.
+1. Get the piece's **unit cost** from Shopify: `graphql_query` on the variant's
+   `inventoryItem { unitCost { amount currencyCode } }`. Look up the product first; never guess IDs.
+   If a variant has no cost, say so and don't estimate it. On 2026-12-02 these were missing: Full Moon
+   Bag (pau022), Gold Key placemat set of 4 (pau001x4), Carmen Gold Blue placemat set of 4
+   (pau002x4), Gold Rainbow placemat set of 6 (pau023x6).
+   TODO(input): confirm whether the Shopify cost already includes freight and duties. Until a
+   partner confirms, treat it as the product cost only and add the items in step 2.
 2. **Landed cost** = unit cost + duties (normal HTS rate or TPA preference, plus Section 301 12.5%
    if it applies) + freight + broker and per-package fees + payment fees (Shop Pay ~3%).
 3. **Margin after offer** = (price − discount − landed cost − shipping we pay) ÷ (price − discount).
-4. Flag any offer that drops margin below the floor. TODO(input): minimum margin (still pending
-   from Juan Pablo, see `docs/plans/2026-11-decisions.md`).
+4. **Minimum margin: 30%** (Juan Pablo, 2026-12-02). Flag any price, offer, bundle or creator deal
+   that drops the margin after the offer below 30%.
+   - Quick ceiling: the lowest price that keeps 30% is landed cost ÷ 0.70. For example, an Opalo bum
+     bag with Shopify cost $232.95 must sell for at least about **$333** before any duties or fees are
+     added. That's at most ~33% off $499.
+   - Stack the offers that can apply together: a sale or WELCOME10 (one per piece), plus creator
+     commission, plus shipping Osmossi pays.
 
 ## Output
 - Trade check: `No change since <date>`, or a list of changes (date, rule, source URL, likely

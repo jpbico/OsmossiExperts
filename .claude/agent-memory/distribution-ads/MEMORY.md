@@ -20,7 +20,7 @@
 - WELCOME10 starts the day the sign-up form goes live. Segment "Customers who haven't purchased" (gid://shopify/Segment/655943991594), one use per customer. Not created yet; create it on go-live day.
 - Sign-up form built in code (storefront repo, branch claude/newsletter-signup), with no Lovable credits. Rule: build in code and push to GitHub, don't spend Lovable credits.
 - Publishing automation: option C (ERP publisher), start in December. Design in docs/erp-publisher-design.md.
-- Creator affiliate commission: 10%.
+- Creator affiliate commission: 10% (superseded 2026-12-02, see below).
 - Email footer: store address + Osmossi disclaimers (docs/lead-capture/email-footer.md).
 
 ## 2026-11-30
@@ -38,9 +38,11 @@
 
 - 2026-12-02: WELCOME10 now applies only to the hidden automatic collection "WELCOME10 eligible (full price)" (gid://shopify/Collection/524698255658, handle welcome10-eligible, rule: compare-at price is empty). Marked-down pieces keep their reduced price. The storefront bag mirrors this (main 1924b66). Customer wording: "WELCOME10 doesn't apply to pieces already marked down."
 
+- 2026-12-02 (Juan Pablo): creator pay is at most 5% of the revenue they bring or convert, so commission is 5% and there's no upfront fee. Minimum margin is 30%. Unit costs are in Shopify (inventoryItem.unitCost).
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Andrea: turn on the welcome automation (condition orders = 0 → WELCOME10 series, else Welcome back). Sign-ups before that get no welcome email.
 - Shopify Email welcome flow (Andrea).
-- Creator fee cap.
+- Does a gifted piece's cost count toward the 5% creator cap?
 - ERP publisher: Pinterest Standard access, Meta system user, access to the ERP repo.
