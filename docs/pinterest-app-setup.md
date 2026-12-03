@@ -15,6 +15,18 @@ file. ERP spec: `jpbico/osmossi-partner-portal` › `docs/modules/11-social-publ
   flow and of a Pin being created through the API. Pinterest requires it even when we're the only
   user. Review takes a few days.
 
+## Status (2026-12-03)
+- **App "Osmossi_ERP", App ID 1649002: Trial access pending.** Use this app.
+- The old app "Osmossi Publisher" (1648499) was denied with no reason given. Don't use it.
+- Pinterest's form now also asks for these (as answered):
+  - developer purpose: Personal API access
+  - use case: Pin creation & scheduling
+  - audience: Businesses
+  - reads Pins/Boards: Yes, mine
+  - a required app icon: the osmossi.com logo
+  - a reCAPTCHA that Juan Pablo ticks
+- While pending, the redirect URI field and the app secret are locked. Continue at step 5 once Pinterest emails the approval. `PINTEREST_APP_ID` will be `1649002`.
+
 ## Steps, in order
 
 ### A. Account (Juan Pablo)
