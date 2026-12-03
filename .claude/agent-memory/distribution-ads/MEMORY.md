@@ -58,6 +58,8 @@
 - First creator shortlist: 10 names, top 3 @masvinoplease (LA, 🇨🇴), @valeriapinedar (Miami), @nicolemdragon (Miami/Bogotá). Status: all "to contact". Refresh every 2 weeks (next ~2026-12-16).
 - Tool limits this session: no Claude in Chrome (cloud), so no Ads Manager reads. Black Days results are still missing. No Bash tool in this agent (use Grep/Read on saved tool-result files). Several marketing MCP servers (ahrefs, klaviyo, hubspot, etc.) failed to connect; not needed.
 
+- 2026-12-03: ERP publisher (Module 11) built in jpbico/osmossi-partner-portal (commit 2f762fc). Approvers are Andrea and Juan Pablo. It's off and in dry run by default. Meta app "Osmossi ERP" (2070237383639204) with system user osmossi-publisher; IG business account 17841430926654508. Still pending: the cron job, the IG_BUSINESS_ACCOUNT_ID secret, Pinterest app plus Standard access, and publishing the ERP.
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Andrea: turn on the welcome automation (condition orders = 0 → WELCOME10 series, else Welcome back). Sign-ups before that get no welcome email.
