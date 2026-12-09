@@ -42,8 +42,30 @@
 
 - 2026-12-02 (Juan Pablo): a gifted piece counts toward the creator's 5%, so commission starts only after 5% of attributed sales has covered the piece's landed cost. Gift Pausayu pieces by default.
 
+## 2026-12-02 trial run (dry run for Juan Pablo; no ERP or Shopify writes)
+- Outputs: docs/distribution/2026-12-07-week.md, docs/ads/2026-12-holiday-gifts.md, docs/creators/shortlist.md, docs/creators/brief-and-dms.md.
+- ERP: the Dec 2026 month plan and the week focus for 12-07 are still empty. There is no ERP tool to set the week focus or month plan (growth-planner or a partner sets them). The proposed slug is `2026-12-holiday-gifts`.
+- ERP: the Advent "24 Days" Stories (Dec 1–24) are scheduled at 11:30, not 11:00. They were kept: it's a consistent series inside the window.
+- ERP: all 10 November Pinterest posts were never posted (still `idea`). The proposal is to move 3 of them into December rather than create duplicates.
+- Shopify: Black Days EXPIRED 2026-11-30 11:30 pm ET. The `black-days` collection still exists with the "One of a kind" image. Marked-down (compare-at) pieces: Elegant Hat, Cielo, Eclipse, the 3 placemat sets. They're not WELCOME10-eligible. Placemat sets are now $120, not $148.
+- Shopify: the `holiday-gift-guide` collection has 17 products (in stock, $120–$499), published to 6 channels. `Collection.publishedOnCurrentPublication` is deprecated in API 2026-10; use resourcePublicationsCount or publishedOnPublication.
+- Shopify: the query filter `vendor:Opalo AND title:'Bum Bag*'` returned nothing; `vendor:Opalo` alone works.
+- Product pages: Ravello doesn't state its origin (the Advent note says "origin to confirm"). The Macuira page says "sustainable", which is a claims risk. Tell store-conversion.
+- SharePoint `Material Ads/Pauta Meta/Campana Alcance` (2026-12-01) has Ravello Box and Macuira Weaving videos. A reach campaign may be planned. Ask before adding a second campaign.
+- Margin finding: on Opalo bum bags, a 5% creator commission alone gives 28.5% (below 30%); with a 10% code, 21.4%. Proposed: leave bum bags out of creator codes and commission (Juan Pablo to decide). Paid at $35/run on a full-price Ravello sale gives ~26.5% after ad cost; on the Victoria, 38.6%.
+- The creator-outreach skill example "Camila ~$45" is off: Camila cost $36 → landed $53.90 (Pompoms is the ~$45 piece).
+- Creator research: Firecrawl scrape of public instagram.com profile pages works (0 credits, via its matched provider) and shows followers, bio and ~3 recent posts with likes and comments. Firecrawl search with site:instagram.com snippets gives follower counts. Paid creator databases (influencers-club, Oriane) were NOT used (credits, beyond public). Modash public list pages are mostly off-niche.
+- First creator shortlist: 10 names, top 3 @masvinoplease (LA, 🇨🇴), @valeriapinedar (Miami), @nicolemdragon (Miami/Bogotá). Status: all "to contact". Refresh every 2 weeks (next ~2026-12-16).
+- Tool limits this session: no Claude in Chrome (cloud), so no Ads Manager reads. Black Days results are still missing. No Bash tool in this agent (use Grep/Read on saved tool-result files). Several marketing MCP servers (ahrefs, klaviyo, hubspot, etc.) failed to connect; not needed.
+
+- 2026-12-03: ERP publisher (Module 11) built in jpbico/osmossi-partner-portal (commit 2f762fc). Approvers are Andrea and Juan Pablo. It's off and in dry run by default. Meta app "Osmossi ERP" (2070237383639204) with system user osmossi-publisher; IG business account 17841430926654508. Still pending: the cron job, the IG_BUSINESS_ACCOUNT_ID secret, Pinterest app plus Standard access, and publishing the ERP.
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Andrea: turn on the welcome automation (condition orders = 0 → WELCOME10 series, else Welcome back). Sign-ups before that get no welcome email.
 - Shopify Email welcome flow (Andrea).
 - ERP publisher: Pinterest Standard access, Meta system user, access to the ERP repo.
+- Juan Pablo: confirm the holiday order-by dates (Standard Dec 13, Express Dec 17); `docs/plans/2026-11-decisions.md` §2 is still open.
+- Is the Black Days Meta ad off? Hide the `black-days` collection or fix its image (Andrea).
+- Does every Ravello order ship in the hummingbird box? (Nov 28 rule: don't state which products ship in it.)
+- Creator terms: bum-bag exclusion, whether gift shipping counts toward the 5%, payout method.
