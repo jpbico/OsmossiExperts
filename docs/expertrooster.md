@@ -66,7 +66,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 7 Keep | `post-purchase-thank-you` | Thank-you and care, who made her piece | loyalty | none | Built |
 | 7 Keep | `review-ugc-request` | Reviews and photo requests with usage rights | loyalty | content-studio, store-conversion | Built |
 | 7 Keep | `repeat-referral-offer` | Modest, targeted repeat and referral offers with a margin check | loyalty | none | Built |
-| 0 Lead | **`weekly-growth-cycle`** (new) | Weekly runbook, research checks, approvals list | marketing-lead | none | Outline |
+| 0 Lead | **`weekly-growth-cycle`** (new) | Weekly runbook, research checks, approvals list | marketing-lead | none | Built |
 
 **30 skills:** 3 new, 4 redefined, 15 shared.
 
