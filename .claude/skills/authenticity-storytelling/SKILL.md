@@ -5,8 +5,8 @@ description: Prove that an Osmossi piece is truly handmade and credit the people
 
 # authenticity-storytelling
 
-Owner agent: `content-studio`. Also used by: `store-conversion` (product pages, FAQs, DMs) and
-`distribution-ads` (ad copy, creator briefs).
+Owner agent: `content-studio`. Also used by: `store-conversion` (product pages, FAQs, DMs),
+`distribution-ads` (ad copy, creator briefs) and `loyalty` (who made her piece).
 Research basis: `docs/research/02-target-customers.md`, `03-competitors.md`,
 `04-trends-and-opportunities.md` (opportunity #1) and `06-threats-and-risks.md` §3–5.
 

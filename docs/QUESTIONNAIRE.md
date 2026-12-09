@@ -36,9 +36,11 @@ Set up 2026-12-09: suggested top 5 and targets in `context/kpi-targets.md`; repo
 3. Google Analytics: is it used on osmossi.com?
 
 ## 7 · Loyalty Agent
-1. Post-purchase timing and channel; handwritten note / insert?
-2. Review incentive rules; UGC rights wording.
-3. Repeat / referral offer: what reward, how often.
+Set up 2026-12-09: flow drafts in `docs/loyalty/post-purchase-flow.md`, offer proposal in
+`docs/loyalty/repeat-referral.md`. Still open:
+1. Approve the in-box card (and printing cost) and the email texts.
+2. Approve, change or drop the repeat and referral offers.
+3. Shopify Email automations: send post-purchase emails automatically, or by hand for the first orders?
 
 ## Marketing Lead (orchestrator)
 1. Weekly rhythm: which day each stage runs.

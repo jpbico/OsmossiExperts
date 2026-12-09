@@ -24,3 +24,7 @@ report: `Bet | Why (evidence) | Owner | Metric | Score`.
 ## Rules
 - Small samples: say "not enough data" instead of a winner. Never stop a test early because of one sale.
 
+
+## Research basis (docs/research, 2026-12-02)
+- Seed the test log with the research's open bets: authenticity carousels vs product carousels (saves), bilingual vs English-only captions, home décor as a first purchase, WhatsApp CTA on high-price pieces (`04`, `05`).
+- `growth-planner` takes the next bets into the monthly plan, and `marketing-lead` into the weekly cycle.

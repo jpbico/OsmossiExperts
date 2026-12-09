@@ -40,7 +40,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 1 Market | `trend-scout` | Trends (Pinterest, Google, Etsy, Amazon, Instagram) and holidays into the ERP | market-intelligence | none | Built |
 | 1 Market | `audience-insights` | The U.S. Latina buyer: values, channels, segments, objections | market-intelligence | none | Built |
 | 1 Market | `price-benchmark` | Osmossi's prices vs comparable bags; mid-to-premium check | market-intelligence | growth-planner | Built |
-| 1 Market | **`trade-cost-watch`** (new) | Weekly trade-rule check plus landed-cost margin check | market-intelligence | growth-planner, store-conversion | Built (costs from Shopify, 30% margin floor) |
+| 1 Market | **`trade-cost-watch`** (new) | Weekly trade-rule check plus landed-cost margin check | market-intelligence | growth-planner, store-conversion, loyalty | Built (costs from Shopify, 30% margin floor) |
 | 2 Plan | `monthly-marketing-plan` | Month plan in the ERP format, now with a risks line | growth-planner | none | Built |
 | 2 Plan | `hero-product-picker` | Hero products, in stock, Opalo first | growth-planner | distribution-ads | Built |
 | 2 Plan | `gift-guide-bundle-builder` | Gift guides by recipient and price; bundles | growth-planner | content-studio | Built, inputs pending |
@@ -50,7 +50,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 3 Content | `reel-editor` | Reels and video Pins, hook in 1–2 s | content-studio | none | Built |
 | 3 Content | `pinterest-pin-builder` | Pins and boards, 4–6 weeks ahead | content-studio | none | Built |
 | 3 Content | `osmossi-brand-review` (redefined) | PASS/FIX on any customer-facing draft, including claims and compliance | content-studio | distribution-ads, store-conversion, loyalty, marketing-lead | Built |
-| 3 Content | **`authenticity-storytelling`** (new) | Proof of craft, credit to communities, handmade-vs-machine education | content-studio | store-conversion, distribution-ads | Built |
+| 3 Content | **`authenticity-storytelling`** (new) | Proof of craft, credit to communities, handmade-vs-machine education | content-studio | store-conversion, distribution-ads, loyalty | Built |
 | 4 Attract | `content-calendar-scheduler` | ERP calendar slots, UTMs, weekly mix check | distribution-ads | none | Built |
 | 4 Attract | `meta-campaign-builder` | Meta campaign specs with benchmarks and URL parameters | distribution-ads | none | Built, inputs pending |
 | 4 Attract | `creator-outreach` | Micro creators, offer mix, briefs with disclosure | distribution-ads | none | Built (pay cap 5% of attributed revenue) |
@@ -63,9 +63,9 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 6 Measure | `funnel-diagnosis` | Where visitors drop, by UTM source | insights | store-conversion | Built |
 | 6 Measure | `ad-performance-review` | Spend, CPA, creative winners vs benchmarks | insights | distribution-ads | Built |
 | 6 Measure | `test-log-next-bets` | Test log and next 3 bets, seeded with the research's bets | insights | marketing-lead, growth-planner | Built |
-| 7 Keep | `post-purchase-thank-you` | Thank-you and care, who made her piece | loyalty | none | Outline |
-| 7 Keep | `review-ugc-request` | Reviews and photo requests with usage rights | loyalty | content-studio, store-conversion | Outline |
-| 7 Keep | `repeat-referral-offer` | Modest, targeted repeat and referral offers with a margin check | loyalty | none | Outline |
+| 7 Keep | `post-purchase-thank-you` | Thank-you and care, who made her piece | loyalty | none | Built |
+| 7 Keep | `review-ugc-request` | Reviews and photo requests with usage rights | loyalty | content-studio, store-conversion | Built |
+| 7 Keep | `repeat-referral-offer` | Modest, targeted repeat and referral offers with a margin check | loyalty | none | Built |
 | 0 Lead | **`weekly-growth-cycle`** (new) | Weekly runbook, research checks, approvals list | marketing-lead | none | Outline |
 
 **30 skills:** 3 new, 4 redefined, 15 shared.
@@ -80,7 +80,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 4 | `distribution-ads` | Built | content-calendar-scheduler, meta-campaign-builder, creator-outreach, lead-capture | brand-voice-copy, osmossi-brand-review, authenticity-storytelling, hero-product-picker, budget-split, ad-performance-review, dm-sales-assistant | 11 |
 | 5 | `store-conversion` | Built | product-page-optimizer, trust-offer-audit, checkout-recovery, dm-sales-assistant | brand-voice-copy, osmossi-brand-review, authenticity-storytelling, lead-capture, review-ugc-request, funnel-diagnosis, trade-cost-watch | 11 |
 | 6 | `insights` | Built | weekly-kpi-report, funnel-diagnosis, ad-performance-review, test-log-next-bets | none | 4 |
-| 7 | `loyalty` | Outline | post-purchase-thank-you, review-ugc-request, repeat-referral-offer | brand-voice-copy, osmossi-brand-review, dm-sales-assistant | 6 |
+| 7 | `loyalty` | Built | post-purchase-thank-you, review-ugc-request, repeat-referral-offer | brand-voice-copy, osmossi-brand-review, authenticity-storytelling, dm-sales-assistant, trade-cost-watch | 8 |
 
 ## Why each share exists
 - **One voice, one gate.** Every customer-facing word goes through `brand-voice-copy` and
