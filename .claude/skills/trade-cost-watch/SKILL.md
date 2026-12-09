@@ -6,7 +6,7 @@ description: Watch U.S. trade rules that change Osmossi's landed cost (Section 3
 # trade-cost-watch
 
 Owner agent: `market-intelligence` (weekly trade check). Also used by: `growth-planner` (margin
-check before prices, promotions and bundles).
+check before prices, promotions and bundles), `store-conversion` (any offer idea on the site).
 Research basis: `docs/research/06-threats-and-risks.md` §1–2.
 
 ## Why

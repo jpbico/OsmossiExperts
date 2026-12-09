@@ -20,10 +20,13 @@ We fill this one agent at a time. Answers go into `context/` and each agent's fi
 4. Lead capture: email tool (Shopify Email? Klaviyo?), WhatsApp Business number, lead magnet.
 
 ## 5 · Store Conversion Agent
-1. Which site is the money page (Shopify vs Lovable) and who can edit it.
-2. Offers available: installments (Shop Pay / Afterpay?), free shipping threshold, returns.
-3. Reviews app; abandoned-checkout flow today.
-4. DM sales: who answers DMs today, tone, what the assistant may and may not promise.
+Answered from the store itself (2026-12-08): the money page is the Lovable storefront (product
+words from Shopify); free U.S. shipping from $70, free 15-day returns, Shop Pay pay in 4; reviews in
+the storefront database (no app); abandoned-checkout email not confirmed. Still open:
+1. Is Shopify's abandoned-checkout email turned on? May the agent write its copy?
+2. Ópalo facts: where and by whom the bum bags and mini bags are made, hours per piece.
+3. DM sales: who answers DMs and WhatsApp today, reply hours, what may not be promised.
+4. Who applies approved product-text changes: a partner by hand, or Claude through the Shopify connector after a yes.
 
 ## 6 · Insights Agent
 1. KPIs that matter (top 5) and their targets.
