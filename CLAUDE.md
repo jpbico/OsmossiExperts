@@ -32,6 +32,10 @@ Skills are shared between agents. Owners and the agents that load each skill are
   `.claude/skills/<name>/SKILL.md` with `name` + `description` only, so they also upload to claude.ai.
 - Each agent **preloads its own skills** (`skills:`), so it doesn't need the `Skill` tool.
 - Built agents keep **project memory** in `.claude/agent-memory/<agent>/` (committed).
+- Each agent reads its **knowledge folder** `knowledge/<agent>/` (README first, then every file) before
+  answering. Put reference documents there; `context/` wins if they disagree.
+- Each agent has a **brain** (`model:` opus / sonnet / haiku) and a **personality** (name, voice, working
+  style): see `docs/agent-brains.md`.
 - Run the whole weekly cycle as the main session: `claude --agent marketing-lead`.
 - Tool names come from the connected MCP servers; if a server renames or drops a tool, update the
   `tools:` lists (an unknown name is ignored silently).

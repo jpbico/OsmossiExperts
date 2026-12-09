@@ -13,8 +13,10 @@ them. This page shows three ways to talk to them, with prompts you can copy.
 | **One expert, directly** | `claude --agent <name>` (e.g. `claude --agent insights`) | Your question; only that expert answers |
 | **One expert, from a normal session** | `claude` | "Use the **store-conversion** agent to …" |
 
-Agent names: `market-intelligence`, `growth-planner`, `content-studio`, `distribution-ads`,
-`store-conversion`, `insights`, `loyalty`, `marketing-lead`.
+Agent names (and who they are): `marketing-lead` (Valentina), `market-intelligence` (Mateo),
+`growth-planner` (Isabel), `content-studio` (Lucía), `distribution-ads` (Diego), `store-conversion`
+(Sofía), `insights` (Tomás), `loyalty` (Elena). Their brains and personalities: `docs/agent-brains.md`.
+You can call them by name: "Use the **store-conversion** agent (Sofía) to …".
 
 **Three habits that get better answers**
 - **Say who you are** ("I'm Juan Pablo" / "Soy Andrea"). Agents need it to write anything into the
