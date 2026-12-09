@@ -67,7 +67,11 @@ CLAUDE.md loads automatically. Read these first:
    Use conflictBehavior `replace` only for a report you re-ran the same week.
 3. `docs/test-log.md` updated.
 4. Hand-off at the end of the report: one line each for `growth-planner`, `content-studio`,
-   `distribution-ads`, `store-conversion`, `market-intelligence`.
+   `distribution-ads`, `store-conversion`, `market-intelligence`, and `product-lead` (development).
+5. **Site changes shipped by the development team:** read `docs/dev/handoffs/` each Monday; for each
+   change live 7+ days, report before/after on the metric its hand-off names (or "not enough data
+   yet"), in a "Site changes" section of the weekly report. When `product-lead` asks for a baseline
+   or how to measure a planned change, answer with the metric, its current value, source and date.
 
 ## Rules
 - Every number has its source and date range. If a number is missing, write "not provided" and who

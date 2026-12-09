@@ -116,3 +116,30 @@ From a normal `claude` session you can do the same by naming the agent:
 Where the answers land: reports in `docs/reports/` and SharePoint (4 - Marketing › Marketing Insights
 Reports), drafts in `docs/` by stage, posts in the ERP calendar, open questions as tasks in the ERP
 project "Marketing Expert Agents".
+
+---
+
+## The development team (storefront and ERP)
+Six more agents build osmossi.com and the ERP, and ask the marketing experts for feedback before
+and after each change. Start them from this folder with the code repos beside it:
+`claude --agent product-lead --add-dir ../osmossi-storefront --add-dir ../osmossi-partner-portal`.
+Names: `product-lead` (Andrés), `ux-designer` (Gabriela), `storefront-developer` (Nicolás),
+`erp-developer` (Carolina), `integrations-engineer` (Santiago), `qa-release` (Paula). How they work:
+`docs/dev/README.md`.
+
+**This week's dev plan**
+> I'm Juan Pablo. Run this week's dev cycle: read Monday's marketing report and Sofía's audits, rank
+> the backlog, and give me the two storefront changes you'd build this week, with what Sofía and Tomás
+> say about each. Specs only; don't build yet.
+
+**A UX audit with marketing's eye**
+> I'm Andrea. Have Gabriela audit how a shopper coming from Instagram on her phone finds and buys a
+> bum bag, in English and Spanish. Ask Sofía to check the top 5 findings. One ranked list.
+
+**Build one approved change**
+> I'm Juan Pablo. The spec docs/dev/specs/<file>.md is approved. Build it, get Sofía and Lucía to
+> review the preview, run Paula's release check and tell me when it's ready to publish.
+
+**Marketing asking for a change** (from any session)
+> Use the store-conversion agent to file a dev request for the size guide on product pages.
+

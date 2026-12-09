@@ -82,6 +82,23 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 6 | `insights` | Built | weekly-kpi-report, funnel-diagnosis, ad-performance-review, test-log-next-bets | none | 4 |
 | 7 | `loyalty` | Built | post-purchase-thank-you, review-ugc-request, repeat-referral-offer | brand-voice-copy, osmossi-brand-review, authenticity-storytelling, dm-sales-assistant, trade-cost-watch | 8 |
 
+## Development team: skills and agents (added 2026-12-09)
+| Skill | What it does | Owner | Also used by | Status |
+|---|---|---|---|---|
+| `dev-weekly-cycle` | Tuesday–Friday dev week after the marketing Monday; ranking; dev report | product-lead | none | Built |
+| `feature-spec` | One-page spec with evidence, experience, acceptance criteria, metric, approvals | product-lead | ux-designer, erp-developer | Built |
+| `marketing-feedback-loop` | Consult marketing before building, preview review before release, measurement after; requests from marketing | product-lead | ux-designer | Built |
+| `ship-change` | Repo rules, checks, push to `main`, Lovable sync and function redeploy, never publish | product-lead | storefront-developer, erp-developer, integrations-engineer | Built |
+| `ux-audit` | Shopper journeys on phone and desktop, both languages, ranked fixes | ux-designer | product-lead | Built |
+| `storefront-design-guide` | Brand tokens, type, buttons, photos, motion, bilingual, accessibility | ux-designer | storefront-developer | Built |
+| `site-quality-check` | Core Web Vitals, Lighthouse, accessibility, technical SEO budgets | qa-release | ux-designer, storefront-developer, integrations-engineer | Built |
+| `release-check` | GO / NO-GO checklist before main and before publish | qa-release | none | Built |
+| `tracking-change` | Pixel, GA4, UTMs, site_events with consent and privacy | integrations-engineer | storefront-developer, qa-release | Built |
+| `shopify-integration` | Storefront vs Admin API, optional requests, snapshots, IDs | integrations-engineer | none | Built |
+| `erp-module-build` | ERP rule-first build with tests, RLS, approved SQL | erp-developer | none | Built |
+
+Marketing skill shared with the dev team: `osmossi-brand-review` (loaded by `ux-designer`).
+
 ## Why each share exists
 - **One voice, one gate.** Every customer-facing word goes through `brand-voice-copy` and
   `osmossi-brand-review`, whichever agent writes it: posts, ads, pages, emails, DMs.

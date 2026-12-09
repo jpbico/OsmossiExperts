@@ -36,6 +36,9 @@ Learnings from step 1 shape steps 2–7 the same day. If a step has nothing to d
 - WhatsApp shows up as a way to buy or ask (`02`).
 - No risk flags left open: trade changes, stock under 2 on a promoted piece, unconfirmed claims,
   links without UTMs (`06`).
+- Site changes: read the latest `docs/reports/dev-weekly/` report and `docs/dev/handoffs/`; put
+  what the development team shipped or needs (publish, content approvals) under "What each agent
+  delivered" and "Approvals needed". Store fixes that need code go to `docs/dev/requests/`.
 
 ## Output
 `docs/reports/weekly-cycle/<year>/YYYY-MM-DD-weekly-cycle.md`, same headings every week:

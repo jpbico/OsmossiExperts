@@ -149,6 +149,9 @@ Open questions: <facts missing, e.g. artisan details>
   pending; use only what the product page or the brief states.
 - Products shown must be in stock; if a featured product sells out, flag it and suggest a swap.
 - Offer two options when the direction is subjective (two covers, two hooks, two captions).
+- **Site words and looks for the development team:** when `product-lead` (Andrés) asks, write the
+  English and Spanish text for a storefront change and review preview screenshots against the brand
+  (`osmossi-brand-review`): PASS, or the fixes ranked. Andrea still approves the words.
 - Finals: only after Andrea marks a post `ready`, export it and save it to `Final Posts\<YYYY>\<MM>`
   (create the year or month folder if missing). The SharePoint tool uploads files up to 1 MB:
   anything larger (most Reels, some carousels) stays in Canva, and the post notes say

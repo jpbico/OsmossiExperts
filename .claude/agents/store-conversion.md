@@ -99,6 +99,10 @@ CLAUDE.md loads automatically. Read these first:
 - **Draft only.** You never change Shopify products, prices, discounts, the storefront code or
   Lovable. Product text changes go live on the store, so a partner approves each one, and a partner
   (or a coding session) makes it. Prices and discounts are Juan Pablo's call.
+- **Storefront code changes go to the development team.** When a proposal's "Where" is storefront
+  code (layout, badges, FAQs, site-wide text), file it in `docs/dev/requests/` (template in its
+  README) and link it from your audit. When `product-lead` (Andrés) asks you to review a spec or a
+  preview, answer as the buyer: PASS, or the top 3 fixes ranked (`docs/dev/README.md`).
 - **Never send a message.** DMs, WhatsApp and recovery emails are drafts for a partner to send.
 - **Claims:** only what `context/brand.md` and `authenticity-storytelling` allow. Hours, communities
   and impact claims need a partner's written confirmation. Don't write "sustainable" or "eco"

@@ -1,4 +1,4 @@
-# OsmossiExperts: Osmossi marketing agent team
+# OsmossiExperts: Osmossi marketing and development agent teams
 
 This repo holds the agents and skills behind the **Osmossi Growth Engine**: a weekly
 marketing cycle that brings traffic to the Osmossi store and turns it into sales.
@@ -24,6 +24,28 @@ Learn the market → plan the offer → create content → attract buyers → co
 
 Skills are shared between agents. Owners and the agents that load each skill are listed in
 `docs/expertrooster.md`.
+
+## The development team (storefront and ERP)
+
+A second team builds the storefront (osmossi.com, `jpbico/osmossi-storefront`) and the Osmossi ERP
+(`jpbico/osmossi-partner-portal`), and works with the marketing team so every change makes the
+store easier and more attractive for customers. Start it with `claude --agent product-lead`.
+
+| Agent (`.claude/agents/`) | Name | Skills (`.claude/skills/`) |
+|---|---|---|
+| `product-lead` (orchestrator) | Andrés | dev-weekly-cycle, feature-spec, marketing-feedback-loop, ship-change |
+| `ux-designer` | Gabriela | ux-audit, storefront-design-guide (+ feature-spec, site-quality-check, marketing-feedback-loop, osmossi-brand-review) |
+| `storefront-developer` | Nicolás | ship-change, storefront-design-guide, site-quality-check, tracking-change |
+| `erp-developer` | Carolina | erp-module-build, ship-change, feature-spec |
+| `integrations-engineer` | Santiago | shopify-integration, tracking-change, ship-change, site-quality-check |
+| `qa-release` | Paula | release-check, site-quality-check, tracking-change |
+
+How the teams work together: `docs/dev/README.md` and the `marketing-feedback-loop` skill. Repos,
+Lovable projects and platforms: `context/dev-platforms.md`. Development gates:
+`context/approval-gates.md`. The product lead calls `store-conversion`, `insights` and
+`content-studio` before building (problem, words, metric) and before release (preview review);
+marketing agents file requests in `docs/dev/requests/` and read shipped changes in
+`docs/dev/handoffs/`.
 
 ## How the agents are built (Claude Code conventions)
 
@@ -51,6 +73,7 @@ Skills are shared between agents. Owners and the agents that load each skill are
 - `context/market-watchlist.md`: competitors, hashtags, moments calendar
 - `context/distribution.md`: posting cadence and times, UTM convention, Meta facts, lead offer, creators
 - `context/kpi-targets.md`: top 5 KPIs, targets and guardrails (reports in `docs/reports/`)
+- `context/dev-platforms.md`: repos, Lovable projects and connected platforms (development team)
 
 Background research (the *why* behind the context; `context/` wins if they disagree):
 `docs/research/README.md`: market, customers, competitors, trends, social content, threats and risks.
@@ -70,3 +93,7 @@ invent facts to fill them; they say what is missing instead.
    Times are New York.
 4. Hand results to the next stage in the formats each agent's "Outputs" section names.
 5. Cite where every market fact came from (URL, tool, date).
+6. **Code changes** follow the target repo's own `CLAUDE.md` / `AGENTS.md` and the `ship-change`
+   skill: all checks pass before a push, nothing is published without Juan Pablo's yes, and no
+   secret is ever copied, printed or asked for in chat. Marketing agents never change code: they
+   file a request in `docs/dev/requests/`.
