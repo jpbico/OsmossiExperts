@@ -73,7 +73,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 ## Agents and the skills they load
 | # | Agent | Status | Own skills | Shared skills it also loads | Total |
 |---|---|---|---|---|---|
-| 0 | `marketing-lead` | Outline | weekly-growth-cycle | weekly-kpi-report, test-log-next-bets, osmossi-brand-review | 4 |
+| 0 | `marketing-lead` | Built | weekly-growth-cycle | weekly-kpi-report, test-log-next-bets, osmossi-brand-review | 4 |
 | 1 | `market-intelligence` | Built | competitor-scan, trend-scout, audience-insights, price-benchmark, trade-cost-watch | none | 5 |
 | 2 | `growth-planner` | Built | monthly-marketing-plan, hero-product-picker, gift-guide-bundle-builder, budget-split | trade-cost-watch, price-benchmark, test-log-next-bets | 7 |
 | 3 | `content-studio` | Built | brand-voice-copy, photo-edit, reel-editor, pinterest-pin-builder, osmossi-brand-review, authenticity-storytelling | gift-guide-bundle-builder, review-ugc-request | 8 |
