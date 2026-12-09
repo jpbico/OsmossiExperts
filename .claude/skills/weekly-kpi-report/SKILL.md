@@ -39,3 +39,8 @@ Conclusion first: 2–3 sentences.
 ```
 Keep it to one page. Same headings every week so trends are easy to compare.
 
+
+## Research basis (docs/research, 2026-12-02)
+- Compare Osmossi's numbers with the outside benchmarks in `05` until Osmossi has its own history. Instagram engagement ~0.45–0.55% of followers; Meta CPM ~$14–23; cost per purchase ~$36–40.
+- Report saves and shares by format (Reels vs carousels) and the authenticity-post results. These test the research's main content bets.
+- `marketing-lead` uses the report to run the weekly cycle.

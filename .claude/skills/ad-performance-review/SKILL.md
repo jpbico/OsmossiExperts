@@ -29,3 +29,7 @@ Cost per result | Verdict`, then 3 lines for `distribution-ads`. Copy to SharePo
 ## Rules
 - Changes in Ads Manager are a partner's action; spend changes are Juan Pablo's call.
 
+
+## Research basis (docs/research, 2026-12-02)
+- Judge results against the `05` benchmarks and the $5/day budget. Paid should amplify posts that already work.
+- `distribution-ads` uses this review to decide what to pause, swap or scale.

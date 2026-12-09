@@ -29,3 +29,7 @@ Owner agent: `insights`. Also used by: `store-conversion`. Status: **built 2026-
 A section in the weekly report (or `docs/reports/weekly/...` addendum): funnel table, weakest step,
 cause, owner, and one test to run.
 
+
+## Research basis (docs/research, 2026-12-02)
+- Use UTMs (`context/distribution.md`) to split the funnel by source: Instagram organic, paid, Pinterest, email, WhatsApp.
+- `store-conversion` uses the diagnosis to choose which pages to fix first.
