@@ -19,8 +19,10 @@ Agent names (and who they are): `marketing-lead` (Valentina), `market-intelligen
 You can call them by name: "Use the **store-conversion** agent (Sofía) to …".
 
 **Three habits that get better answers**
-- **Say who you are** ("I'm Juan Pablo" / "Soy Andrea"). Agents need it to write anything into the
-  ERP (`requested_by`), and they stop and ask if it's missing.
+- **In Claude Code, say who you are** ("I'm Juan Pablo" / "Soy Andrea"). Agents need it to write
+  anything into the ERP (`requested_by`), and they stop and ask if it's missing. **In the ERP chat**
+  (CRM › Marketing › Talk to your experts) you don't need to: the experts know who you are from your
+  sign-in.
 - **Say what you want back and by when** ("one page", "a list of approvals", "before Friday").
 - **Say how far they may go.** By default they only draft: nothing is published, spent, priced or
   sent without a partner's yes. If you want ERP changes (calendar posts, trends, week focus), say so.
