@@ -46,6 +46,7 @@ Skills are shared between agents. Owners and the agents that load each skill are
 - `context/content-formats.md`: format sizes, production steps, pre-post checklist
 - `context/market-watchlist.md`: competitors, hashtags, moments calendar
 - `context/distribution.md`: posting cadence and times, UTM convention, Meta facts, lead offer, creators
+- `context/kpi-targets.md`: top 5 KPIs, targets and guardrails (reports in `docs/reports/`)
 
 Background research (the *why* behind the context; `context/` wins if they disagree):
 `docs/research/README.md`: market, customers, competitors, trends, social content, threats and risks.

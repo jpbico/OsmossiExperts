@@ -29,9 +29,11 @@ the storefront database (no app); abandoned-checkout email not confirmed. Still 
 4. Who applies approved product-text changes: a partner by hand, or Claude through the Shopify connector after a yes.
 
 ## 6 · Insights Agent
-1. KPIs that matter (top 5) and their targets.
-2. Access: GA4, Meta Ads reporting, Lovable analytics.
-3. Report day/time and where it goes (ERP, email, Teams).
+Set up 2026-12-09: suggested top 5 and targets in `context/kpi-targets.md`; report every Monday to
+`docs/reports/weekly/` and as Word in SharePoint (4 - Marketing › Marketing Insights Reports). Still open:
+1. Confirm or change the targets.
+2. Who pastes Instagram insights and Meta ad numbers each Monday until they are connected.
+3. Google Analytics: is it used on osmossi.com?
 
 ## 7 · Loyalty Agent
 1. Post-purchase timing and channel; handwritten note / insert?

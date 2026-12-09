@@ -59,10 +59,10 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 5 Convert | `trust-offer-audit` | Trust signals and offers vs competitors | store-conversion | none | Built |
 | 5 Convert | `checkout-recovery` | Recover carts with service, not discounts | store-conversion | none | Built |
 | 5 Convert | `dm-sales-assistant` (redefined) | Instagram and WhatsApp sales replies, English/Spanish | store-conversion | distribution-ads, loyalty | Built |
-| 6 Measure | `weekly-kpi-report` | KPIs vs targets and outside benchmarks | insights | marketing-lead | Outline |
-| 6 Measure | `funnel-diagnosis` | Where visitors drop, by UTM source | insights | store-conversion | Outline |
-| 6 Measure | `ad-performance-review` | Spend, CPA, creative winners vs benchmarks | insights | distribution-ads | Outline |
-| 6 Measure | `test-log-next-bets` | Test log and next 3 bets, seeded with the research's bets | insights | marketing-lead, growth-planner | Outline |
+| 6 Measure | `weekly-kpi-report` | KPIs vs targets and outside benchmarks | insights | marketing-lead | Built |
+| 6 Measure | `funnel-diagnosis` | Where visitors drop, by UTM source | insights | store-conversion | Built |
+| 6 Measure | `ad-performance-review` | Spend, CPA, creative winners vs benchmarks | insights | distribution-ads | Built |
+| 6 Measure | `test-log-next-bets` | Test log and next 3 bets, seeded with the research's bets | insights | marketing-lead, growth-planner | Built |
 | 7 Keep | `post-purchase-thank-you` | Thank-you and care, who made her piece | loyalty | none | Outline |
 | 7 Keep | `review-ugc-request` | Reviews and photo requests with usage rights | loyalty | content-studio, store-conversion | Outline |
 | 7 Keep | `repeat-referral-offer` | Modest, targeted repeat and referral offers with a margin check | loyalty | none | Outline |
@@ -79,7 +79,7 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | 3 | `content-studio` | Built | brand-voice-copy, photo-edit, reel-editor, pinterest-pin-builder, osmossi-brand-review, authenticity-storytelling | gift-guide-bundle-builder, review-ugc-request | 8 |
 | 4 | `distribution-ads` | Built | content-calendar-scheduler, meta-campaign-builder, creator-outreach, lead-capture | brand-voice-copy, osmossi-brand-review, authenticity-storytelling, hero-product-picker, budget-split, ad-performance-review, dm-sales-assistant | 11 |
 | 5 | `store-conversion` | Built | product-page-optimizer, trust-offer-audit, checkout-recovery, dm-sales-assistant | brand-voice-copy, osmossi-brand-review, authenticity-storytelling, lead-capture, review-ugc-request, funnel-diagnosis, trade-cost-watch | 11 |
-| 6 | `insights` | Outline | weekly-kpi-report, funnel-diagnosis, ad-performance-review, test-log-next-bets | none | 4 |
+| 6 | `insights` | Built | weekly-kpi-report, funnel-diagnosis, ad-performance-review, test-log-next-bets | none | 4 |
 | 7 | `loyalty` | Outline | post-purchase-thank-you, review-ugc-request, repeat-referral-offer | brand-voice-copy, osmossi-brand-review, dm-sales-assistant | 6 |
 
 ## Why each share exists
