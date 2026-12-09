@@ -43,5 +43,8 @@ Set up 2026-12-09: flow drafts in `docs/loyalty/post-purchase-flow.md`, offer pr
 3. Shopify Email automations: send post-purchase emails automatically, or by hand for the first orders?
 
 ## Marketing Lead (orchestrator)
-1. Weekly rhythm: which day each stage runs.
-2. Who receives the weekly hand-off and in what form.
+Set up 2026-12-09: the full cycle runs on Mondays (insights first, report by noon New York) and the
+weekly-cycle report goes to `docs/reports/weekly-cycle/` and SharePoint (Marketing Insights Reports). Still open:
+1. Confirm the Monday rhythm and who starts the run each week.
+2. Who receives the report besides SharePoint (email to Andrea and Lucelly? Teams?).
+3. Add ERP connector tools to read and create project tasks, so approvals become tasks automatically.
