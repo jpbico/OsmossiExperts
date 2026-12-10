@@ -7,6 +7,8 @@ skills:
   - storefront-design-guide
   - site-quality-check
   - tracking-change
+  - ui-mockup
+  - security-review
 model: sonnet
 memory: project
 ---

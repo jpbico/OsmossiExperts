@@ -42,7 +42,11 @@ Owner agent: `qa-release`. Status: **built 2026-12-09**.
 15. Marketing preview review done (`marketing-feedback-loop`): Sofía and Lucía PASS or fixes made.
 16. Andrea approved customer-facing words and design; Juan Pablo approved any gated item.
 
+**Security**
+17. Security-relevant change (list in `security-review`)? Sebastián's review is PASS (or FIXES done);
+    link `docs/dev/security/...`. A BLOCK is a NO-GO.
+
 ## Verdict
-GO only if 1–16 are PASS or N/A. Otherwise NO-GO with the failing items and steps to reproduce.
+GO only if 1–17 are PASS or N/A. Otherwise NO-GO with the failing items and steps to reproduce.
 End with the publish instruction for Juan Pablo: "Publish <project> in the Lovable editor; the
 preview is on commit <sha>." Then a smoke test on the live site after he publishes.

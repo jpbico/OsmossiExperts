@@ -6,6 +6,7 @@ skills:
   - ship-change
   - erp-module-build
   - feature-spec
+  - security-review
 model: opus
 memory: project
 ---

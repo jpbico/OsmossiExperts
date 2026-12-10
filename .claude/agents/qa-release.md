@@ -6,6 +6,7 @@ skills:
   - release-check
   - site-quality-check
   - tracking-change
+  - security-review
 model: sonnet
 memory: project
 ---

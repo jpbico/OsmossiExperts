@@ -5,7 +5,8 @@ description: Write a short, buildable spec for an Osmossi storefront or ERP chan
 
 # feature-spec
 
-Owner agent: `product-lead` (with `ux-designer` for the experience part). Status: **built 2026-12-09**.
+Owner agent: `product-lead` (with `ux-designer` for the flow, `ui-designer` for the screens and
+`security-engineer` for security criteria). Status: **built 2026-12-09**.
 
 ## Template
 Save as `docs/dev/specs/YYYY-MM-DD-<topic>.md`:
@@ -33,6 +34,12 @@ Metric, baseline (value, source, date), expected direction, when insights reads 
 ## Build notes
 Files likely touched, data needed (Shopify fields, tables), tracking events, repo rules that apply
 (AGENTS.md / CLAUDE.md lines).
+
+## UI (ui-designer)
+Component | Tokens | Size | States | Motion | Accessibility; mock-up links.
+
+## Security (security-engineer, if relevant)
+Threats, security acceptance criteria, review status.
 
 ## Risks and approvals
 Privacy, credits, platform terms, prices or discounts touched (all gated), rollback plan.

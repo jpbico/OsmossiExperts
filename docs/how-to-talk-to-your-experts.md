@@ -120,11 +120,12 @@ project "Marketing Expert Agents".
 ---
 
 ## The development team (storefront and ERP)
-Six more agents build osmossi.com and the ERP, and ask the marketing experts for feedback before
+Eight more agents build osmossi.com and the ERP, and ask the marketing experts for feedback before
 and after each change. Start them from this folder with the code repos beside it:
 `claude --agent product-lead --add-dir ../osmossi-storefront --add-dir ../osmossi-partner-portal`.
-Names: `product-lead` (Andrés), `ux-designer` (Gabriela), `storefront-developer` (Nicolás),
-`erp-developer` (Carolina), `integrations-engineer` (Santiago), `qa-release` (Paula). How they work:
+Names: `product-lead` (Andrés), `ux-designer` (Gabriela), `ui-designer` (Mariana),
+`storefront-developer` (Nicolás), `erp-developer` (Carolina), `integrations-engineer` (Santiago),
+`qa-release` (Paula), `security-engineer` (Sebastián). How they work:
 `docs/dev/README.md`.
 
 **This week's dev plan**

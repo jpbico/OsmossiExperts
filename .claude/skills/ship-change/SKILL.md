@@ -25,7 +25,7 @@ Owner agent: `product-lead` (process); used by `storefront-developer`, `erp-deve
    (`npm run dev` or `npm run preview` + Playwright).
 6. **Commit** with a plain-English message saying what the customer or partner will notice.
 7. **Push to `main`** only if the spec is marked approved (and `qa-release` said GO when the change
-   is customer-facing). `main` syncs to the Lovable preview, not to the live site.
+   is customer-facing, with `security-engineer`'s PASS when it is security-relevant). `main` syncs to the Lovable preview, not to the live site.
 8. **Confirm the sync**: `mcp__Lovable__get_project` → its latest commit equals your commit.
 9. **Supabase functions changed?** Send one Lovable message (about 0.2 credits, pre-approved):
    "Please redeploy the edge function <name> from the current code (commit <sha>). Do not change

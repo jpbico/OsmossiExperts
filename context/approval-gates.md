@@ -31,3 +31,5 @@ Writing research into the ERP (for example, trend notes) is not publishing and n
 | Database changes (tables, row-level security, cron jobs) | **Juan Pablo** |
 | New secrets, paid accounts, platform terms, new data scopes, new trackers or data sent to ad platforms | **Juan Pablo** |
 | Prices, discounts, Shopify products and policies | Not dev work: partner actions (prices and discounts: **Juan Pablo**) |
+| Accepting a security risk (shipping with a high or critical finding open), rotating keys, changing who has access | **Juan Pablo** |
+| A suspected security incident | **Juan Pablo**, told immediately; customer notification decided with an attorney |

@@ -7,6 +7,8 @@ skills:
   - tracking-change
   - ship-change
   - site-quality-check
+  - security-review
+  - vulnerability-watch
 model: sonnet
 memory: project
 ---

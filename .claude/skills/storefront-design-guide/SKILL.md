@@ -5,7 +5,7 @@ description: Osmossi's design rules for the storefront and ERP screens - brand p
 
 # storefront-design-guide
 
-Owner agent: `ux-designer`. Shared with `storefront-developer`. Status: **built 2026-12-09**.
+Owner agent: `ui-designer`. Shared with `storefront-developer`. Status: **built 2026-12-09**.
 
 ## Sources of truth (read, don't copy values into new places)
 - Brand: `context/brand.md` (palette with hex values, logo rules, voice, wording rules).

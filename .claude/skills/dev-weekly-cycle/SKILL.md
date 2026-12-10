@@ -15,9 +15,10 @@ The dev week starts the day after the marketing cycle, so it builds on Monday's 
 | Tue | 1 Intake | `product-lead` | Read the Monday weekly-cycle report (`docs/reports/weekly-cycle/`), new `docs/conversion/` audits, open `docs/dev/requests/`, last week's `docs/dev/handoffs/` results from `insights` |
 | Tue | 2 Rank | `product-lead` | Update `docs/dev/backlog.md`: score each item (below), pick at most 2 storefront items + 1 ERP item for the week |
 | Tue | 3 Consult | `marketing-feedback-loop` (before) | Ask `store-conversion` and `insights` what problem each pick solves and how it will be measured |
-| Tue–Wed | 4 Spec | `ux-designer` + `product-lead` | `feature-spec` for each pick; content and design go to Andrea for approval |
+| Tue–Wed | 4 Spec | `ux-designer` (flow) + `ui-designer` (screens) + `product-lead` | `feature-spec` for each pick; `security-engineer` adds security criteria when relevant; content and design go to Andrea for approval |
 | Wed–Thu | 5 Build | `storefront-developer`, `erp-developer`, `integrations-engineer` | `ship-change` on approved specs only |
-| Thu | 6 Review | `marketing-feedback-loop` (preview) + `qa-release` | Marketing reviews the Lovable preview; Paula runs `release-check` |
+| Thu | 6 Review | `marketing-feedback-loop` (preview) + `security-engineer` + `qa-release` | Marketing reviews the Lovable preview; Sebastián reviews security-relevant diffs; Paula runs `release-check` |
+| 1st Tue of month | — | `security-engineer` | `vulnerability-watch`, to-do list in the dev report |
 | Fri | 7 Report | `product-lead` | Hand-offs to marketing, weekly dev report, publish requests to Juan Pablo |
 | +7–14 days | 8 Measure | `insights` | Before/after numbers for each shipped item, in the next Monday report |
 

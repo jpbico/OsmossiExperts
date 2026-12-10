@@ -90,14 +90,17 @@ each skill**. A skill has one **owner** (the agent responsible for keeping it ri
 | `marketing-feedback-loop` | Consult marketing before building, preview review before release, measurement after; requests from marketing | product-lead | ux-designer | Built |
 | `ship-change` | Repo rules, checks, push to `main`, Lovable sync and function redeploy, never publish | product-lead | storefront-developer, erp-developer, integrations-engineer | Built |
 | `ux-audit` | Shopper journeys on phone and desktop, both languages, ranked fixes | ux-designer | product-lead | Built |
-| `storefront-design-guide` | Brand tokens, type, buttons, photos, motion, bilingual, accessibility | ux-designer | storefront-developer | Built |
+| `storefront-design-guide` | Brand tokens, type, buttons, photos, motion, bilingual, accessibility | ui-designer | storefront-developer | Built |
+| `ui-mockup` | Phone-first screens in every state with real tokens; component spec | ui-designer | storefront-developer | Built 2026-12-10 |
+| `security-review` | Threat model and code review: secrets, RLS, functions, input, AI chats, tracking; PASS / FIXES / BLOCK | security-engineer | qa-release, storefront-developer, erp-developer, integrations-engineer | Built 2026-12-10 |
+| `vulnerability-watch` | Monthly dependencies, RLS coverage, access and 2-step login, app scopes, secret rotation | security-engineer | integrations-engineer | Built 2026-12-10 |
 | `site-quality-check` | Core Web Vitals, Lighthouse, accessibility, technical SEO budgets | qa-release | ux-designer, storefront-developer, integrations-engineer | Built |
 | `release-check` | GO / NO-GO checklist before main and before publish | qa-release | none | Built |
 | `tracking-change` | Pixel, GA4, UTMs, site_events with consent and privacy | integrations-engineer | storefront-developer, qa-release | Built |
 | `shopify-integration` | Storefront vs Admin API, optional requests, snapshots, IDs | integrations-engineer | none | Built |
 | `erp-module-build` | ERP rule-first build with tests, RLS, approved SQL | erp-developer | none | Built |
 
-Marketing skill shared with the dev team: `osmossi-brand-review` (loaded by `ux-designer`).
+Marketing skill shared with the dev team: `osmossi-brand-review` (loaded by `ux-designer` and `ui-designer`).
 
 ## Why each share exists
 - **One voice, one gate.** Every customer-facing word goes through `brand-voice-copy` and

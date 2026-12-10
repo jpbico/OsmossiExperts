@@ -34,11 +34,13 @@ store easier and more attractive for customers. Start it with `claude --agent pr
 | Agent (`.claude/agents/`) | Name | Skills (`.claude/skills/`) |
 |---|---|---|
 | `product-lead` (orchestrator) | Andrés | dev-weekly-cycle, feature-spec, marketing-feedback-loop, ship-change |
-| `ux-designer` | Gabriela | ux-audit, storefront-design-guide (+ feature-spec, site-quality-check, marketing-feedback-loop, osmossi-brand-review) |
-| `storefront-developer` | Nicolás | ship-change, storefront-design-guide, site-quality-check, tracking-change |
+| `ux-designer` | Gabriela | ux-audit (+ feature-spec, site-quality-check, marketing-feedback-loop, osmossi-brand-review) |
+| `ui-designer` | Mariana | storefront-design-guide, ui-mockup (+ site-quality-check, osmossi-brand-review) |
+| `storefront-developer` | Nicolás | ship-change, storefront-design-guide, site-quality-check, tracking-change, ui-mockup, security-review |
 | `erp-developer` | Carolina | erp-module-build, ship-change, feature-spec |
 | `integrations-engineer` | Santiago | shopify-integration, tracking-change, ship-change, site-quality-check |
-| `qa-release` | Paula | release-check, site-quality-check, tracking-change |
+| `qa-release` | Paula | release-check, site-quality-check, tracking-change, security-review |
+| `security-engineer` | Sebastián | security-review, vulnerability-watch (+ tracking-change) |
 
 How the teams work together: `docs/dev/README.md` and the `marketing-feedback-loop` skill. Repos,
 Lovable projects and platforms: `context/dev-platforms.md`. Development gates:
