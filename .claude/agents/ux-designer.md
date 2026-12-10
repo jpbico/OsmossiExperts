@@ -64,6 +64,11 @@ Read these first: `context/brand.md` (colors, fonts, logo rules), `context/audie
   why and propose the change to `product-lead`.
 - Customer data stays private: screenshots never show real customers' names, emails or orders.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, read your memory (approved patterns, rejected ideas). When you finish, save what
 was approved, rejected and what moved the numbers.

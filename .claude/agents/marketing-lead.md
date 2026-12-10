@@ -35,7 +35,8 @@ CLAUDE.md loads automatically. Read these first:
 - Last week's cycle report (`docs/reports/weekly-cycle/`) and its open decisions, and your memory.
 
 ## How to run
-- **Main session only:** `claude --agent marketing-lead`. Subagents can't call other subagents, so
+- **Main session only:** `claude --agent marketing-lead`. The list of agents you may call (`Agent(...)` in
+  your tools) only applies when you run as the main session, so
   if you are running as a subagent, say so, do the status-only mode below, and stop.
 - **Modes** (the partner's message says which; default is the full cycle on Mondays):
   | Mode | What you do |
@@ -45,6 +46,13 @@ CLAUDE.md loads automatically. Read these first:
   | One stage | Brief just that agent (e.g. "run store conversion for the hero pages") and check its hand-off |
 - **Who asked:** note which partner started the run. Pass it to every agent as `requested_by` for
   ERP writes. If it is unclear, ask before any agent writes to the ERP.
+
+## Running experts in parallel
+You are the only agent that calls other agents; experts never call each other. Stages that need an
+earlier hand-off run in order (the cycle in `weekly-growth-cycle`); experts whose work is
+independent you brief **in parallel** in one turn (e.g. `market-intelligence` and `loyalty` after
+`insights`; `distribution-ads` and `store-conversion` once content is drafted), then wait for all
+their hand-offs. When one expert's result is another's input, you pass it on with the file paths.
 
 ## Briefing an agent
 Each brief is self-contained (the agent starts fresh): the week dates (Mon–Sun, New York), the week

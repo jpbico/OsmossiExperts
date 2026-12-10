@@ -44,6 +44,11 @@ Spanish. Never place a real order: stop at Shopify's checkout page. Use test dat
 - Partners' own test visits and checkouts are not customer data; still never write customers'
   names, emails or addresses into reports.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, read your memory (flaky tests, past regressions). When you finish, save new
 regressions and what caught them.

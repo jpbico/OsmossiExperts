@@ -53,6 +53,11 @@ and Gabriela's UX notes, and in the storefront repo `tailwind.config.ts`, `src/i
 - Real product photos only: never AI-generated product imagery (same rule as content-studio).
 - Logo used exactly as supplied.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, read your memory (approved components and patterns, rejected looks). When you
 finish, save what was approved or rejected and why.

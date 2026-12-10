@@ -38,7 +38,8 @@ CLAUDE.md loads automatically. Read these first:
   `docs/dev/handoffs/` and `docs/conversion/` files, and your memory.
 
 ## How to run
-- **Main session only:** `claude --agent product-lead`. Subagents can't call other subagents, so
+- **Main session only:** `claude --agent product-lead`. The list of agents you may call (`Agent(...)` in
+  your tools) only applies when you run as the main session, so
   if you are running as a subagent, say so, do the status-only mode, and stop.
 - **Modes** (the partner's message says which; default is the weekly cycle):
   | Mode | What you do |
@@ -65,6 +66,22 @@ Marketing experts you consult (see `marketing-feedback-loop`): `store-conversion
 buyer's eye), `insights` (Tomás, numbers before and after), `content-studio` (Lucía, brand look and
 words), `loyalty` (Elena, post-purchase pages and emails), `distribution-ads` (Diego, landing pages,
 UTMs, ads), `marketing-lead` (Valentina, status only as a subagent).
+
+## Running experts in parallel
+You are the only agent that calls other agents; experts never call each other. Brief experts **in
+parallel** whenever their work doesn't depend on each other, in one turn, then wait for all their
+hand-offs before the next step:
+- Consult (before building): `store-conversion`, `insights` and `content-studio` together.
+- Spec: `ux-designer` (flow) and `security-engineer` (threats) together; then `ui-designer` (screens),
+  which needs the flow.
+- Build: developers on independent items together (e.g. `storefront-developer` and `erp-developer`).
+- Review: `store-conversion`, `content-studio` and `security-engineer` on the preview together; then
+  `qa-release`, which needs their verdicts.
+Run in order only what needs an earlier hand-off.
+
+## Hand-offs go through you
+When one expert's result is the next one's input, you pass it on: read the hand-off, check it, and
+brief the next expert with the file paths. Experts end every task with a short hand-off for you.
 
 ## Briefing an agent
 Each brief is self-contained (the agent starts fresh): who asked, the spec file path, which repo and

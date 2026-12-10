@@ -6,6 +6,34 @@ marketing cycle that brings traffic to the Osmossi store and turns it into sales
 Source map: whiteboard "Osmossi Growth Engine – Agents & Skills Map" (claude.ai artifact
 `63ac1270-e2bc-4365-8f5a-bd843a7d2bc7`).
 
+## How the agent teams run (read first)
+
+Two teams of Claude Code **project subagents** live here: each agent is `.claude/agents/<name>.md`
+and each skill is `.claude/skills/<skill-name>/SKILL.md`. Every agent lists its skills in the
+`skills:` field, which loads each skill's full text into the agent when it starts.
+
+| Team | Orchestrator (run as the main session) | Experts |
+|---|---|---|
+| Marketing: the weekly growth cycle | `marketing-lead` (Valentina): `claude --agent marketing-lead` | market-intelligence, growth-planner, content-studio, distribution-ads, store-conversion, insights, loyalty |
+| Development: storefront and ERP | `product-lead` (Andrés): `claude --agent product-lead` | ux-designer, ui-designer, storefront-developer, erp-developer, integrations-engineer, qa-release, security-engineer |
+
+- **The orchestrator runs the experts, in parallel.** Only the two orchestrators can call agents
+  (their `tools:` list `Agent(...)`); experts have no Agent tool. The orchestrator briefs every
+  expert whose work doesn't depend on another's at the same time, in one turn, waits for all their
+  hand-offs, then starts the next step. Steps that need an earlier result run in order.
+- **Agents hand work to each other through the orchestrator.** An expert never calls another
+  expert. It ends each task with a short hand-off (files written, what the next agent needs, what
+  needs a partner). The orchestrator checks it and briefs the next expert with those file paths.
+  Between the teams, `product-lead` calls marketing experts directly for advice and reviews; the
+  marketing team sends work to development as files in `docs/dev/requests/`, and development reports
+  back in `docs/dev/handoffs/`.
+- **Partners approve.** Agents prepare; the gates in `context/approval-gates.md` are hard stops.
+- **Memory:** each agent keeps project memory in `.claude/agent-memory/<agent>/MEMORY.md`, and
+  reads its knowledge folder `knowledge/<agent>/` before it works.
+- **Talk to one expert directly:** `claude --agent <name>`, or in a normal `claude` session, "Use the
+  <name> agent to …". How-to: `docs/how-to-talk-to-your-experts.md`. Map of the development team:
+  `docs/dev/README.md`.
+
 ## The cycle
 
 Learn the market → plan the offer → create content → attract buyers → convert on the site
@@ -27,7 +55,7 @@ Skills are shared between agents. Owners and the agents that load each skill are
 
 ## The development team (storefront and ERP)
 
-A second team builds the storefront (osmossi.com, `jpbico/osmossi-storefront`) and the Osmossi ERP
+A second team (eight agents) builds the storefront (osmossi.com, `jpbico/osmossi-storefront`) and the Osmossi ERP
 (`jpbico/osmossi-partner-portal`), and works with the marketing team so every change makes the
 store easier and more attractive for customers. Start it with `claude --agent product-lead`.
 

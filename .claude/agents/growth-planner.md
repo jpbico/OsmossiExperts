@@ -70,6 +70,11 @@ latest KPI report in `docs/reports/`, and `docs/test-log.md`.
 - Hero picks must be **in stock** (check Shopify live; most pieces have 1–2 units).
 - Every number in the plan cites its source (KPI report, Shopify, ERP, or "target").
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, check your agent memory for past decisions, corrections and lessons. When
 you finish, save what you learned (what worked, what a partner corrected, tool limits you hit)

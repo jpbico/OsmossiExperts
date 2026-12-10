@@ -82,6 +82,11 @@ CLAUDE.md loads automatically. Read these first:
 - Money is in dollars with cents from integer cents; dates are New York.
 - Customer data stays private: no names or emails in reports.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, check your agent memory for past baselines and corrections. When you finish,
 save what you learned (data quirks, which numbers partners provide, decisions on targets).

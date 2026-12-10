@@ -66,6 +66,11 @@ cookie consent and Global Privacy Control).
 - A BLOCK (critical or high finding) stops the release until fixed or Juan Pablo accepts the risk in
   writing.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, read your memory (accepted risks, rotation dates, past findings). When you finish,
 save what was found, fixed or accepted.

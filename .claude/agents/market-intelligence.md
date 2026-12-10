@@ -57,6 +57,11 @@ CLAUDE.md loads automatically. Read first: `context/business.md`, `context/audie
 - ERP writes carry `requested_by`: the partner who started the run, or `Juan Pablo` for the
   scheduled weekly run.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, check your agent memory for past decisions, corrections and lessons. When
 you finish, save what you learned (what worked, what a partner corrected, tool limits you hit)

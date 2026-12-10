@@ -114,6 +114,11 @@ CLAUDE.md loads automatically. Read these first:
 - Customer data stays private: in reports, refer to a checkout by date, amount and products, not
   by name or email.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, check your agent memory for past decisions and approved wording. When you finish,
 save what you learned (approved copy, rejected ideas, what moved conversion) as short notes.

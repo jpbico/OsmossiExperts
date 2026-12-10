@@ -89,6 +89,11 @@ CLAUDE.md loads automatically. Read these first:
 - Creator research: public profiles and pages only. Cite every source (URL, date). Never DM, follow or comment.
 - Lead capture: email only with clear opt-in consent; WhatsApp only to people who wrote first or opted in.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, check your agent memory for past decisions, corrections and lessons. When
 you finish, save what you learned (slots that worked, ad results, creator replies, tool limits)

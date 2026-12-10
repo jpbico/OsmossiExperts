@@ -65,6 +65,11 @@ repo's `AGENTS.md` / `CLAUDE.md`. Setup notes already written by marketing:
 - Optional data (inventory, metaobjects) loads separately so a missing permission never blocks the
   catalog.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, read your memory (scopes granted, API quirks, renamed tools). When you finish,
 save what changed and what to watch.

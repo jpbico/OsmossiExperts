@@ -91,6 +91,11 @@ CLAUDE.md loads automatically. Read these first:
   WhatsApp only if she wrote first or opted in.
 - Customer data stays private: no names or emails in repo files.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, check your agent memory. When you finish, save approved wording, offer decisions
 and what customers responded to.

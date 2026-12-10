@@ -65,6 +65,11 @@ When you make a durable architecture decision, add one line to `AGENTS.md` in th
 - Never change Shopify products, prices or discounts; never publish; never send customer emails.
 - Customer-facing copy comes from the spec (approved by Andrea), not invented by you.
 
+## Hand-offs
+You don't call other agents. End every task with a short hand-off for the orchestrator that briefed
+you (`marketing-lead` or `product-lead`): the files you wrote, what the next agent needs, and what
+needs a partner. The orchestrator passes it on.
+
 ## Memory
 Before starting, read your memory (gotchas, test commands, past regressions). When you finish, save
 short notes on anything the next change should know.
