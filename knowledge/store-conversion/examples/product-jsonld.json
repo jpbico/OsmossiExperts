@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "Example Woven Bag (placeholder product)",
+  "image": ["https://osmossi.com/images/example-bag-1x1.jpg"],
+  "description": "Placeholder description: replace with the real product copy from Shopify.",
+  "sku": "EXAMPLE-SKU-001",
+  "brand": { "@type": "Brand", "name": "Osmossi" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://osmossi.com/product/example-bag",
+    "priceCurrency": "USD",
+    "price": "68.00",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition"
+  }
+}

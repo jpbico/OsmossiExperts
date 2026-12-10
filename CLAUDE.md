@@ -85,7 +85,9 @@ marketing agents file requests in `docs/dev/requests/` and read shipped changes 
 - Each agent **preloads its own skills** (`skills:`), so it doesn't need the `Skill` tool.
 - Built agents keep **project memory** in `.claude/agent-memory/<agent>/` (committed).
 - Each agent reads its **knowledge folder** `knowledge/<agent>/` (README first, then every file) before
-  answering. Put reference documents there; `context/` wins if they disagree.
+  answering, and prefers it over memory (the "Before you answer" section in every agent file).
+  `docs/` holds notes from official documentation, each with its source link and read date;
+  `examples/` holds 2-3 worked examples, and the code ones run as they are. `context/` wins if they disagree.
 - Each agent has a **brain** (`model:` opus / sonnet / haiku) and a **personality** (name, voice, working
   style): see `docs/agent-brains.md`.
 - Run the whole weekly cycle as the main session: `claude --agent marketing-lead`.

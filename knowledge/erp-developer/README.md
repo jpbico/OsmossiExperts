@@ -8,6 +8,12 @@ answers or starts any task.
 - Notes from partners on how they actually use each ERP screen
 - Accounting guidance from a CPA (summaries, no account numbers)
 
+## Folders
+- `docs/`: reference notes taken from official documentation. Each note names its **source link**
+  and the date it was read, lists what the page says, and then, separately, how Osmossi applies it.
+- `examples/`: two or three small worked examples that show what good looks like. Code examples
+  run as they are; the command is in each file's first lines.
+
 ## How to add a document
 - Markdown, plain text or PDF; one topic per file, with a clear name and a date, e.g.
   `2026-12-checkout-notes.md`.
