@@ -1,5 +1,5 @@
 # Show the price and "Add to bag" on a phone product page without scrolling
-Status: draft · approved by ☐ (Andrea: words/design) ☐ (Juan Pablo: if gated) · built ☐ · live ☐
+Status: approved by ☑ Juan Pablo (2026-12-13) ☐ Andrea (look, carrito/bolsa) · built ☑ (storefront `bf0ffb0`, on main 2026-12-13) · live ☐ (Juan Pablo publishes)
 Requested by: Juan Pablo (dev week 2026-12-08) · Repo: storefront · Owner agent: storefront-developer (Nicolás)
 Written by Andrés (product-lead) with Gabriela (ux-designer); marketing input from Sofía and
 Tomás. First run: all roles played by Andrés.
