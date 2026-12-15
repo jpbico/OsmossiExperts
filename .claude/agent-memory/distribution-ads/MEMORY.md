@@ -60,6 +60,14 @@
 
 - 2026-12-03: ERP publisher (Module 11) built in jpbico/osmossi-partner-portal (commit 2f762fc). Approvers are Andrea and Juan Pablo. It's off and in dry run by default. Meta app "Osmossi ERP" (2070237383639204) with system user osmossi-publisher; IG business account 17841430926654508. Still pending: the cron job, the IG_BUSINESS_ACCOUNT_ID secret, Pinterest app plus Standard access, and publishing the ERP.
 
+## 2026-12-15 weekly run (Dec 14-20), requested by Juan Pablo via Valentina
+- ERP update_post notes limit is 5000 chars; Lucía's notes are near it, so append only short DISTRIBUTION lines and replace placeholders rather than adding blocks. update_post replaces notes: always send the full old text plus the append.
+- Shopify: use `collectionByIdentifier(identifier:{handle:...})`, `collectionByHandle` is rejected. Shopify was reachable this run.
+- All Dec 15-20 links verified (UTM campaign 2026-12-holiday-gifts). Created idea post 20e25281 (37 hours Reel, Fri 12-18 12:00). Older duplicate idea bdac03d0 (Dec 9) still open: lesson, list_posts the whole month before saying "no post exists".
+- Pinterest: manual upload by Andrea is not blocked by the missing app approval. Proposed 3 hand-upload Pins (Dec 16, 18, 21).
+- Holiday-gifts ad: launch status unknown; ask for Ads Manager paste. Ravello now $489 (spec still says $499). $5/day AddToCart will stay "Learning limited".
+- Creators: no DM known sent; hold outreach until after Christmas (juan pablo decides).
+
 ## Open items
 - Black Days ad results (baseline), and whether Purchase reaches the pixel.
 - Andrea: turn on the welcome automation (condition orders = 0 → WELCOME10 series, else Welcome back). Sign-ups before that get no welcome email.
